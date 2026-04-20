@@ -48,6 +48,10 @@
             <IRI>tag:evagriusponticus.net,2015:person:tkebuchava:lasha</IRI>
             <name>Lasha Tkebuchava</name>
         </item>
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:person:yanik:benjamin</IRI>
+            <name>Benjamin Yanik</name>
+        </item>
         
         <item>
             <IRI>http://dbpedia.org/resource/Evagrius_Ponticus</IRI>
