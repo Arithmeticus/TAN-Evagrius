@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="../../../TAN-2021/schemas/TAN-T.rnc"?>
 <?xml-model href="../../../TAN-2021/schemas/tan.sch"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" TAN-version="2021" id="tag:kalvesmaki.com,2014:text:cpg6583a:grc:neandro-1559">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" TAN-version="2021" id="tag:kalvesmaki.com,2014:text:cpg6583a:grc:Neander-1559">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -16,10 +16,10 @@
       </fileDesc>
    </teiHeader>
    <head xmlns="tag:textalign.net,2015:ns">
-      <name>Greek text of Maxims Useful for Life, part one, edited by Neandro (1559)</name>
-      <desc>Neandro published editio princeps of this work in Greek, based on an as-yet unidentified
+      <name>Greek text of Maxims Useful for Life, part one, edited by Neander (1559)</name>
+      <desc>Neander published editio princeps of this work in Greek, based on an as-yet unidentified
          manuscript. Reference numerals introduced by J. Kalvesmaki in 2025.</desc>
-      <master-location href="https://raw.githubusercontent.com/Arithmeticus/TAN-Evagrius/master/cpg6583a/cpg6583a.grc.1559.neandro.xml"/>
+      <master-location href="https://raw.githubusercontent.com/Arithmeticus/TAN-Evagrius/master/cpg6583a/cpg6583a.grc.1559.Neander.xml"/>
       <license which="by_4.0" licensor="kalvesmaki"/>
       <work which="cpg6583a"/>
       <vocabulary>
@@ -27,7 +27,7 @@
          <name>General keywords associated with the TAN collection for Evagrius of Pontus</name>
          <location href="../TAN-voc/evagrius.TAN-voc.xml" accessed-when="2018-05-29-04:00"/>
       </vocabulary>
-      <source which="Neandro 1559"/>
+      <source which="Neander 1559"/>
       <adjustments>
          <normalization which="accents normalized"/>
       </adjustments>

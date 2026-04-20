@@ -1406,23 +1406,23 @@
                 <IRI>tag:kalvesmaki.com,2014:text:cpg6583a:chu-cyrl:veder-2008</IRI>
                 <name>cpg6583a chu-cyrl Veder</name>
                 <name>cpg6583a chu-cyrl 2008</name>
-                <name>Old Church Slavonic translation, in Cyrillic, of the Greek text of Capita paraenetica [altera] from Neandro (1559)</name>
+                <name>Old Church Slavonic translation, in Cyrillic, of the Greek text of Capita paraenetica [altera] from Neander (1559)</name>
                 <location accessed-when="2025-11-12T22:54:42.9317859-05:00" href="../cpg6583a/cpg6583a.chu-cyrl.2008.veder.xml"/>
             </item>
             <item>
                 <IRI>tag:kalvesmaki.com,2014:text:cpg6583a:chu-glag:veder-2008</IRI>
                 <name>cpg6583a chu-glag Veder</name>
                 <name>cpg6583a chu-glag 2008</name>
-                <name>Old Church Slavonic translation, in Glagolitic, of the Greek text of Capita paraenetica [altera] from Neandro (1559)</name>
+                <name>Old Church Slavonic translation, in Glagolitic, of the Greek text of Capita paraenetica [altera] from Neander (1559)</name>
                 <location accessed-when="2025-11-12T22:54:55.1325469-05:00" href="../cpg6583a/cpg6583a.chu-glag.2008.veder.xml"/>
             </item>
             
             <item>
-                <IRI>tag:kalvesmaki.com,2014:text:cpg6583a:grc:neandro-1559</IRI>
-                <name>cpg6583a grc Neandro</name>
+                <IRI>tag:kalvesmaki.com,2014:text:cpg6583a:grc:Neander-1559</IRI>
+                <name>cpg6583a grc Neander</name>
                 <name>cpg6583a grc 1559</name>
-                <name>Greek text of Capita paraenetica [altera] from Neandro (1559)</name>
-                <location accessed-when="2025-11-12T22:56:51.0577336-05:00" href="../cpg6583a/cpg6583a.grc.1559.neandro.xml"/>
+                <name>Greek text of Capita paraenetica [altera] from Neander (1559)</name>
+                <location accessed-when="2025-11-12T22:56:51.0577336-05:00" href="../cpg6583a/cpg6583a.grc.1559.Neander.xml"/>
             </item>
             
             <item>
@@ -1442,11 +1442,11 @@
             </item>
             
             <item>
-                <IRI>tag:kalvesmaki.com,2014:text:cpg6583a:lat:neandro-1559</IRI>
-                <name>cpg6583a lat Neandro</name>
+                <IRI>tag:kalvesmaki.com,2014:text:cpg6583a:lat:Neander-1559</IRI>
+                <name>cpg6583a lat Neander</name>
                 <name>cpg6583a lat 1559</name>
-                <name>Latin translation of the Greek text of Capita paraenetica [altera] from Neandro (1559)</name>
-                <location accessed-when="2025-11-12T22:57:39.8686963-05:00" href="../cpg6583a/cpg6583a.lat.1559.neandro.xml"/>
+                <name>Latin translation of the Greek text of Capita paraenetica [altera] from Neander (1559)</name>
+                <location accessed-when="2025-11-12T22:57:39.8686963-05:00" href="../cpg6583a/cpg6583a.lat.1559.Neander.xml"/>
             </item>
             
             <item>
@@ -1487,7 +1487,7 @@
                 <IRI>tag:kalvesmaki.com,2014:text:cpg6583b:chu-cyrl:veder-2008</IRI>
                 <name>cpg6583b chu-cyrl Veder</name>
                 <name>cpg6583b chu-cyrl 2008</name>
-                <name>Old Church Slavonic translation, in Cyrillic, of the Greek text of Sententiae abducentes hominem a corruptibilibus from Neandro (1559)</name>
+                <name>Old Church Slavonic translation, in Cyrillic, of the Greek text of Sententiae abducentes hominem a corruptibilibus from Neander (1559)</name>
                 <location accessed-when="2025-11-12T22:59:13.4706379-05:00" href="../cpg6583b/cpg6583b.chu-cyrl.2008.veder.xml"/>
             </item>
             
@@ -1495,16 +1495,16 @@
                 <IRI>tag:kalvesmaki.com,2014:text:cpg6583b:chu-glag:veder-2008</IRI>
                 <name>cpg6583b chu-glag Veder</name>
                 <name>cpg6583b chu-glag 2008</name>
-                <name>Old Church Slavonic translation, in Glagolitic, of the Greek text of Sententiae abducentes hominem a corruptibilibus from Neandro (1559)</name>
+                <name>Old Church Slavonic translation, in Glagolitic, of the Greek text of Sententiae abducentes hominem a corruptibilibus from Neander (1559)</name>
                 <location accessed-when="2025-11-12T22:59:24.2759679-05:00" href="../cpg6583b/cpg6583b.chu-glag.2008.veder.xml"/>
             </item>
             
             <item>
-                <IRI>tag:kalvesmaki.com,2014:text:cpg6583b:grc:neandro-1559</IRI>
-                <name>cpg6583b grc Neandro</name>
+                <IRI>tag:kalvesmaki.com,2014:text:cpg6583b:grc:Neander-1559</IRI>
+                <name>cpg6583b grc Neander</name>
                 <name>cpg6583b grc 1559</name>
-                <name>Greek text of Sententiae abducentes hominem a corruptibilibus from Neandro (1559)</name>
-                <location accessed-when="2025-11-12T22:59:34.7448747-05:00" href="../cpg6583b/cpg6583b.grc.1559.neandro.xml"/>
+                <name>Greek text of Sententiae abducentes hominem a corruptibilibus from Neander (1559)</name>
+                <location accessed-when="2025-11-12T22:59:34.7448747-05:00" href="../cpg6583b/cpg6583b.grc.1559.Neander.xml"/>
             </item>
             
             <item>
@@ -1540,11 +1540,11 @@
             </item>
             
             <item>
-                <IRI>tag:kalvesmaki.com,2014:text:cpg6583b:lat:neandro-1559</IRI>
-                <name>cpg6583b lat Neandro</name>
+                <IRI>tag:kalvesmaki.com,2014:text:cpg6583b:lat:Neander-1559</IRI>
+                <name>cpg6583b lat Neander</name>
                 <name>cpg6583b lat 1559</name>
-                <name>Latin translation of Greek text of Sententiae abducentes hominem a corruptibilibus from Neandro (1559)</name>
-                <location accessed-when="2025-11-12T23:00:30.4649106-05:00" href="../cpg6583b/cpg6583b.lat.1559.neandro.xml"/>
+                <name>Latin translation of Greek text of Sententiae abducentes hominem a corruptibilibus from Neander (1559)</name>
+                <location accessed-when="2025-11-12T23:00:30.4649106-05:00" href="../cpg6583b/cpg6583b.lat.1559.Neander.xml"/>
             </item>
             
             <item>

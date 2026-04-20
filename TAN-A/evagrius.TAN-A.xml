@@ -885,7 +885,7 @@
       <claim subject="evagrius_nešić_2024" verb="translates" object="cpg2442" in-lang="srp"/>
       
       <!-- cpg2443 -->
-      <claim subject="elter_1892 neandro_1559 grynaeus_1569 schöning_1608 schöning_1679 
+      <claim subject="elter_1892 Neander_1559 grynaeus_1569 schöning_1608 schöning_1679 
          orelli_1819 duc_1624" verb="edits" object="cpg2443"/>
       <claim verb="edits" object="cpg2443">
          <subject scriptum="migne_1857">
@@ -896,7 +896,7 @@
       </claim>
       <claim subject="Dysinger_1990 evagrius_sinkewicz_2003" verb="translates" object="cpg2443" in-lang="eng"/>
       <claim subject="Muyldermans_1943" verb="translates" object="cpg2443" in-lang="fra"/>
-      <claim subject="neandro_1559 grynaeus_1569 schöning_1608 schöning_1679 
+      <claim subject="Neander_1559 grynaeus_1569 schöning_1608 schöning_1679 
          orelli_1819 duc_1624" verb="translates" object="cpg2443" in-lang="lat"/>
       <claim verb="translates" object="cpg2443" in-lang="lat">
          <subject scriptum="migne_1857">
@@ -1357,9 +1357,9 @@
 
 
       <!-- cpg6583a -->
-      <claim subject="neandro_1559 grynaeus_1569 schöning_1608 schöning_1679 
+      <claim subject="Neander_1559 grynaeus_1569 schöning_1608 schöning_1679 
          orelli_1819 duc_1624" verb="edits" object="cpg6583a"/>
-      <claim subject="neandro_1559 grynaeus_1569 schöning_1608 schöning_1679 
+      <claim subject="Neander_1559 grynaeus_1569 schöning_1608 schöning_1679 
          orelli_1819 duc_1624" verb="translates" object="cpg6583a" in-lang="lat"/>
       <claim verb="edits" object="cpg6583a">
          <subject scriptum="migne_1857">
@@ -1389,9 +1389,9 @@
 
 
       <!-- cpg6583b -->
-      <claim subject="neandro_1559 grynaeus_1569 schöning_1608 schöning_1679 
+      <claim subject="Neander_1559 grynaeus_1569 schöning_1608 schöning_1679 
          duc_1624 suarez_1673 orelli_1819" verb="edits" object="cpg6583b"/>
-      <claim subject="neandro_1559 grynaeus_1569 schöning_1608 schöning_1679 
+      <claim subject="Neander_1559 grynaeus_1569 schöning_1608 schöning_1679 
          duc_1624 suarez_1673 orelli_1819" verb="translates" object="cpg6583b" in-lang="lat"/>
       <claim verb="edits" object="cpg6583b-hye cpg6583b-hye2">
          <subject scriptum="Armenian_1855">

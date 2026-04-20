@@ -13,24 +13,24 @@
          <name>General keywords associated with the TAN collection for Evagrius of Pontus</name>
          <location href="../TAN-voc/evagrius.TAN-voc.xml" accessed-when="2025-11-12"/>
       </vocabulary>
-      <source accessed-when="2025-11-12" xml:id="grc-Neandro" which="cpg6583a grc Neandro"/>
+      <source accessed-when="2025-11-12" xml:id="grc-Neander" which="cpg6583a grc Neander"/>
       <source accessed-when="2025-11-12" xml:id="grc-PG" which="cpg6583a grc PG"/>
       <source accessed-when="2025-11-18" xml:id="syr-Bettiolo" which="cpg6583a syr Bettiolo"/>
       <source accessed-when="2025-11-12" xml:id="chu-cyrl-Veder" which="cpg6583a chu-cyrl Veder"/>
       <source accessed-when="2025-11-12" xml:id="chu-glag-Veder" which="cpg6583a chu-glag Veder"/>
       <source accessed-when="2025-12-27" xml:id="hye-Venice-A" which="cpg6583a hye 1855 version a"/>
       <source accessed-when="2025-12-27" xml:id="hye-Venice-B" which="cpg6583a hye 1855 version b"/>
-      <source accessed-when="2025-11-12" xml:id="lat-Neandro" which="cpg6583a lat Neandro"/>
+      <source accessed-when="2025-11-12" xml:id="lat-Neander" which="cpg6583a lat Neander"/>
       <source accessed-when="2025-11-12" xml:id="lat-PG" which="cpg6583a lat PG"/>
       <vocabulary-key>
          <alias id="all" idrefs="Greek Syriac Slavonic Armenian Latin"/>
          <alias id="Syriac" idrefs="syr-Bettiolo"/>
-         <alias id="Greek" idrefs="grc-Neandro grc-PG"/>
+         <alias id="Greek" idrefs="grc-Neander grc-PG"/>
          <alias id="Slavonic" idrefs="chu-cyrl-Veder chu-glag-Veder"/>
          <alias id="Armenian" idrefs="hye-Venice-A hye-Venice-B"/>
-         <alias id="Latin" idrefs="lat-Neandro lat-PG"/>
+         <alias id="Latin" idrefs="lat-Neander lat-PG"/>
 
-         <alias id="Neandro" idrefs="grc-Neandro lat-Neandro"/>
+         <alias id="Neander" idrefs="grc-Neander lat-Neander"/>
          <alias id="Orelli" idrefs="grc-PG lat-PG"/>
          <person xml:id="kalvesmaki" which="Joel Kalvesmaki"/>
       </vocabulary-key>

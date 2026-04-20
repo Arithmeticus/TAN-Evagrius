@@ -13,8 +13,8 @@
          <name>General keywords associated with the TAN collection for Evagrius of Pontus</name>
          <location href="../TAN-voc/evagrius.TAN-voc.xml" accessed-when="2025-11-12"/>
       </vocabulary>
-      <source accessed-when="2025-11-12" xml:id="grc-Neandro" which="cpg6583b grc Neandro"/>
-      <source accessed-when="2025-11-12" xml:id="lat-Neandro" which="cpg6583b lat Neandro"/>
+      <source accessed-when="2025-11-12" xml:id="grc-Neander" which="cpg6583b grc Neander"/>
+      <source accessed-when="2025-11-12" xml:id="lat-Neander" which="cpg6583b lat Neander"/>
       <source accessed-when="2025-11-12" xml:id="grc-PG" which="cpg6583b grc PG"/>
       <source accessed-when="2025-11-12" xml:id="lat-PG" which="cpg6583b lat PG"/>
       <source accessed-when="2025-11-12" xml:id="grc-PG-frag" which="cpg6583b grc PG frag"/>
@@ -27,14 +27,14 @@
       <source accessed-when="2025-11-14" xml:id="hye-Venice-B" which="cpg6583b hye 1855 version b"/>
       <vocabulary-key>
          <alias id="all" idrefs="Greek Syriac Slavonic Georgian Armenian Latin"/>
-         <alias id="Greek" idrefs="grc-Neandro grc-PG grc-PG-frag"/>
+         <alias id="Greek" idrefs="grc-Neander grc-PG grc-PG-frag"/>
          <alias id="Syriac" idrefs="syr-Bettiolo"/>
          <alias id="Slavonic" idrefs="chu-cyrl-Veder chu-glag-Veder"/>
          <alias id="Georgian" idrefs="kat-Tkebuchava"/>
          <alias id="Armenian" idrefs="hye-Venice-A hye-Venice-B"/>
-         <alias id="Latin" idrefs="lat-Neandro lat-PG lat-PG-frag"/>
+         <alias id="Latin" idrefs="lat-Neander lat-PG lat-PG-frag"/>
          
-         <alias id="Neandro" idrefs="grc-Neandro lat-Neandro"/>
+         <alias id="Neander" idrefs="grc-Neander lat-Neander"/>
          <alias id="Orelli" idrefs="grc-PG lat-PG"/>
          <person xml:id="kalvesmaki" which="Joel Kalvesmaki"/>
       </vocabulary-key>
