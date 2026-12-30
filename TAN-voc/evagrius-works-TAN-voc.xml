@@ -1542,6 +1542,10 @@
             <name xml:lang="eng">199 Chapters of Evagrius's Disciples</name>
             <name xml:lang="lat">Capita cic auctoribus discipulis Evagrii</name>
             <name>cpg2483</name>
+            <desc>This collection, preserved most completely in Athens Benaki gr. 53, was dated
+                by Géhin in his 2007 edition to the early 5th c., and by Bunge in his 2021 study
+                to the mid-fifth century. Bunge sees in the collection a missing link between Evagrius's
+                writings and the Origenism condemned in the sixth century.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2483:version:syr</IRI>

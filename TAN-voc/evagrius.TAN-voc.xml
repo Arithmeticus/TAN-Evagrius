@@ -404,6 +404,13 @@
                 <name xml:lang="srp">Лазар Нешић, превод оф Противречитељ, Евагрије Понтски</name>
                 <location accessed-when="2023-12-07T21:26:06.9782846-05:00" href="../cpg2434/cpg2434.srp.2023.nesic.xml"/>
             </item>
+            <!--<item>
+                <IRI>tag:kalvesmaki.com,2014:cpg2434.syr.2024.fogielman</IRI>
+                <name>cpg2434 syr 2024</name>
+                <name>cpg2434 syr fogielman</name>
+                <name xml:lang="eng">Charles-Antoine Fogielman's edition of the Syriac translation of the Antirrehtikos of Evagrios Pontikos</name>
+                <location accessed-when="" href="../cpg2434/cpg2434.syr.2024.fogielman.xml"/>
+            </item>-->
             
             <!-- CPG 2435: Ad monachos -->
             <item>

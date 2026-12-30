@@ -634,6 +634,7 @@
       <claim subject="evagrius_nieścior_1998" verb="translates" object="cpg2433" in-lang="pol"/>
       <claim subject="kocijančič_and_širca_2015" verb="translates" object="cpg2433" in-lang="slv"/>
       <claim subject="evagrius_ica_2006" verb="translates" object="cpg2433" in-lang="rum"/>
+      <claim subject="nara_2023" verb="translates" object="cpg2433" in-lang="por"/>
       <claim subject="Muyldermans_1946" verb="edits" object="cpg2433-hye"/>
       <claim subject="frankenberg_1912" verb="edits" object="cpg2433-syr"/>
       
@@ -652,8 +653,9 @@
       <claim subject="sargisean_1907" verb="edits" object="cpg2434-hye"/>
       <claim subject="lolasvili_1984" verb="edits" object="cpg2434-kat"/>
       <claim subject="sims_williams_1985 Hansen_1955" verb="edits" object="cpg2434-sog"/>
-      <claim subject="frankenberg_1912" verb="edits" object="cpg2434-syr"/>
+      <claim subject="frankenberg_1912 fogielman_2024" verb="edits" object="cpg2434-syr"/>
       <claim subject="k'oč'lamazašvili_2019" verb="edits" object="cpg2434-kat"/>
+      <claim subject="fogielman_2024" verb="translates" object="cpg2434" in-lang="fra"/>
       
       <!-- cpg2435 -->
       <claim
@@ -747,6 +749,7 @@
       <claim subject="Muehlberger_2017a Muehlberger_2017b" verb="translates" object="cpg2440" in-lang="eng"/>
       <claim subject="evagrius_wagenaar_1987" verb="translates" object="cpg2440" in-lang="nld"/>
       <claim subject="evagrius_nieścior_1998" verb="translates" object="cpg2440" in-lang="pol"/>
+      <claim subject="nara_2023" verb="translates" object="cpg2440" in-lang="por"/>
       <claim subject="frankenberg_1912" verb="edits" object="cpg2440-syr"/>
       
       <!-- cpg2441 -->
@@ -931,6 +934,7 @@
       <claim subject="evagrius_nieścior_1998" verb="translates" object="cpg2452" in-lang="pol"/>
       <claim subject="kocijančič_and_širca_2015" verb="translates" object="cpg2452" in-lang="slv"/>
       <claim subject="evagrius_rubio_sadia_1995" verb="translates" object="cpg2452" in-lang="spa"/>
+      <claim subject="nara_2023" verb="translates" object="cpg2452" in-lang="por"/>
       <claim subject="Arras_1986" verb="edits" object="cpg2452-gez"/>
       <claim subject="hausherr_1939a" verb="edits" object="cpg2452-ara"/>
       <claim subject="suryani_1986" verb="edits" object="cpg2452-ara"/>
@@ -943,6 +947,7 @@
       <claim subject="hausherr_1933b" verb="translates" object="cpg2453" in-lang="lat"/>
       <claim subject="evagrius_nieścior_1998" verb="translates" object="cpg2453" in-lang="pol"/>
       <claim subject="kocijančič_and_širca_2015" verb="translates" object="cpg2453" in-lang="slv"/>
+      <claim subject="nara_2023" verb="translates" object="cpg2453" in-lang="por"/>
       <claim subject="hausherr_1933b" verb="edits" object="cpg2453-syr"/>
       
       <!-- cpg2454 -->
@@ -1006,12 +1011,14 @@
       <claim subject="evagrius_casiday_2006" verb="translates" object="cpg2461" in-lang="eng"/>
       <claim subject="Hausherr_1934" verb="translates" object="cpg2461" in-lang="fra"/>
       <claim subject="kocijančič_and_širca_2015" verb="translates" object="cpg2461" in-lang="slv"/>
+      <claim subject="nara_2023" verb="translates" object="cpg2461" in-lang="por"/>
       <claim subject="da_lagarde_1886" verb="edits" object="cpg2461-cop"/>
       
       <!-- cpg2462 -->
       <claim subject="migne_1857" verb="edits" object="cpg2462"/>
       <claim subject="Ward_1984" verb="translates" object="cpg2462" in-lang="eng"/>
       <claim subject="migne_1857" verb="translates" object="cpg2462" in-lang="lat"/>
+      <claim subject="nara_2023" verb="translates" object="cpg2462" in-lang="por"/>
       
       <!-- cpg2463 -->
       <claim subject="Géhin_1996" verb="edits" object="cpg2463"/>
@@ -1078,6 +1085,7 @@
       <claim subject="furrer_pilliod_2000" verb="edits" object="cpg2475"/>
       <claim subject="muyldermans_1952" verb="translates" object="cpg2475" in-lang="fra"/>
       <claim subject="muyldermans_1952" verb="edits" object="cpg2475-syr"/>
+      <claim subject="nara_2023" verb="translates" object="cpg2475" in-lang="por"/>
       
       <!-- cpg2476 -->
       <claim subject="muyldermans_1934a" verb="edits" object="cpg2476"/>
@@ -1099,6 +1107,7 @@
       
       <!-- cpg2481 -->
       <claim subject="ḳaṭraya_draguet_1972 lebon_1949" verb="edits" object="cpg2481.1"/>
+      <claim subject="nara_2023" verb="translates" object="cpg2481.1 cpg2481.3 cpg2481.4" in-lang="por"/>
       <claim subject="sargisean_1907" verb="edits" object="cpg2481.2"/>
       <claim subject="Muyldermans_1963" verb="edits" object="cpg2481.3"/>
       <claim subject="grébaut_1915" verb="edits" object="cpg2481.4"/>
@@ -1118,9 +1127,11 @@
       <claim subject="evagrius_brakke_2009" verb="translates" object="nocpg01" in-lang="eng"/>
       <claim subject="Hausherr_1940" verb="edits" object="nocpg01-ara"/>
       <claim subject="kocijančič_and_širca_2015" verb="translates" object="nocpg02" in-lang="slv"/>
+      <claim subject="nara_2023" verb="translates" object="nocpg02" in-lang="por"/>
       <claim subject="diekamp_1981" verb="edits" object="nocpg03"/>
       <claim subject="evagrius_casiday_2006" verb="translates" object="nocpg03" in-lang="eng"/>
       <claim subject="kocijančič_and_širca_2015" verb="translates" object="nocpg03" in-lang="slv"/>
+      <claim subject="nara_2023" verb="translates" object="nocpg03" in-lang="por"/>
       <claim subject="Muyldermans_1932" verb="edits" object="nocpg04"/>
       <claim subject="evagrius_casiday_2006" verb="translates" object="nocpg04" in-lang="eng"/>
       <claim subject="Cramer_1844" verb="edits" object="nocpg05"/>

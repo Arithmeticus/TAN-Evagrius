@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../../../TAN-2021/schemas/TAN-T.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../TAN-2021/schemas/TAN.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" TAN-version="2021"
+  id="tag:kalvesmaki.com,2014:cpg2469.2.grc.muyldermans">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title/>
+      </titleStmt>
+      <publicationStmt>
+        <ab/>
+      </publicationStmt>
+      <sourceDesc>
+        <ab/>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <head xmlns="tag:textalign.net,2015:ns">
+    <name xml:lang="eng">Admonition on the Marks of Serenity, recension 2, Greek edition by
+      Muyldermans</name>
+    <master-location
+      href="https://raw.githubusercontent.com/Arithmeticus/TAN-Evagrius/master/cpg2469/cpg2469.grc.1955.muyldermans.xml"/>
+    <license which="by_4.0" licensor="kalvesmaki"/>
+
+    <work which="Admonitio_de_signis_quietis"/>
+    <version which="cpg2469_recension_2"/>
+    <vocabulary>
+      <IRI>tag:kalvesmaki.com,2014:tan-key:evagrius</IRI>
+      <name>General keywords associated with the TAN collection for Evagrius of Pontus</name>
+      <location href="../TAN-voc/evagrius.TAN-voc.xml" accessed-when="2017-12-16-05:00"/>
+    </vocabulary>
+
+
+    <source which="Muyldermans 1955a"/>
+    <adjustments>
+      <normalization which="accents normalized"/>
+    </adjustments>
+    <vocabulary-key>
+      <person xml:id="kalvesmaki" which="Joel Kalvesmaki"/>
+    </vocabulary-key>
+
+    <file-resp who="kalvesmaki"/>
+    <resp roles="editor" who="kalvesmaki"/>
+    <resp roles="transcriber" who="kalvesmaki"/>
+
+    <change when="2024-01-04" who="kalvesmaki">Started file</change>
+    <to-do> </to-do>
+  </head>
+
+  <text>
+
+    <body xml:lang="grc">
+      <milestone unit="page" n="400"/>
+      <milestone unit="folio" n="291"/>
+      <div type="title" n="title">
+        <p>Μακαρίου Σκητιώτου Παραίνεσις</p>
+      </div>
+      <div type="chapter" n="1">
+        <p>Ὅσοι θέλουσιν εὐσεβῶς ζῆν ἐν Χριστῷ Ἰησοῦ, ταῦτα φυλαττέτωσαν· τοῦ Θεοῦ συνεργοῦντος
+          αὐτοῖς.</p>
+      </div>
+      <div type="chapter" n="2">
+        <p>Πρὸ πάντων μὲν ἡσυχίαν ἀσκεῖν καὶ ἀπὸ ἀργολογίας φυλάξαι τὸ στόμα ὅτι καθὼς γέγραπται·
+          «ἀπὸ πολυλογίας, οὐκ ἐκφεύξεται ἁμαρτία·» <ref cRef="Prov 10.19"/></p>
+      </div>
+      <div type="chapter" n="3">
+        <p>Εἰ ἐστίν σοι λόγος συνετός, ἀποκρίθητι τῷ πλησίον· εἰ δὲ μή, ἡ χεῖρ σου ἔστω ἐπὶ τῷ
+          στόματί σου.</p>
+      </div>
+      <div type="chapter" n="4">
+        <p>Τέκνον, μὴ καταλάλει ἀδελφοῦ· μηδὲ ἀνέχου καταλαλούντων· ἵνα μὴ, καθὼς λέγει τὸ Πνεῦμα τὸ
+          ἅγιον, ἐκδιωχθῇς ἐν ταῖς σαῖς δεήσεσι καταισχυμμένος «τὸν» γὰρ «καταλαούντα λάθρα τὸν
+          πλησίον αὐτοῦ, τούτον ἐξεδίωκον»<ref cRef="Ps 100.5"/>. ἀλλὰ μᾶλλον ἐὰν γένηται χρεία, ἐν
+          ἀγάπῃ Θεοῦ ἔλεγξον. «ὁ γὰρ ἐλέγχων, ὡς γέγραπται, μετὰ παρρησίας εἰρηνοποιεῖ»<ref
+            cRef="Prov 10.10"/>.</p>
+      </div>
+      <div type="chapter" n="5">
+        <p>Τέκνον, ἃ μισεῖς, ἄλλῳ μὴ ποιήσῃς· καὶ ὃ θέλεις, ἵνα ποιήσῃ σοι πλησίον. καὶ σὺ τὸ ὅμοιον
+          ποίει.</p>
+      </div>
+      <div type="chapter" n="6">
+        <p>Τέκνον, γέλωτα ἄκαιρον καὶ ἀπρεπῆ, <milestone unit="folio" n="292"/> ἔκκοψον ἀπὸ σοῦ.</p>
+      </div>
+      <div type="chapter" n="7">
+        <p>Σπούδασον μὴ λυπῆσαι ἀδελφόν, καὶ μὴ ἀποδώσῃς κακὸν ἀντὶ κακοῦ τινι· ἀλλὰ νίκα ἐν τῷ
+          ἀγαθῷ τὸ κακόν.</p>
+      </div>
+      <div type="chapter" n="8">
+        <p>Τέκνον, εἰς ὑπακοὴν ἕτοιμος ἔσο, ὅση σοι δύναμίς ἐστιν.</p>
+      </div>
+      <div type="chapter" n="9">
+        <p>Πρόσεχε μὴ ποιεῖν τι πρὸς τὸ τοῖς ἀνθρώποις ἀρέσκειν· ἵνα μὴ ζημιωθῇς. ἀλλὰ πᾶν ὃ ἐὰν
+          ποιῇς, ὡς ἐπόπτην τὸν Θεὸν ἔχων ποίει, καὶ οὐχ ἁμαρτήσῃς ποτέ,</p>
+      </div>
+      <div type="chapter" n="10">
+        <p>Τέκνον, πρόσεχε σεαυτῷ ἐν πάσῃ σου ἐργάσιᾳ· καὶ μὴ ἐκκλίνῃς δεξιὰ μήτε ἀριστερά· ἀλλὰ τὸ
+          ἴσον κράτει, ἐν παντὶ πράγματι.</p>
+      </div>
+      <div type="chapter" n="11">
+        <p>Τέκνον, τοὺς λογισμούς σου διάκρινε, εἰ κατὰ Θεὸν εἰσιν· ἐὰν δὲ οὐ δύνασαι, ἐρώτησον τὸν
+          δυνάμενον εὐθὺς διακρῖναι. Τέκνον, ἐὰν ἔλθῃ σοι λογισμὸς αἰσχρὸς ἢ ἀπρεπής, εὐθέως τὴν
+          μέλλουσαν κόλασιν διάγραψον ἐν ἑαυτῷ, καὶ δραπετεύει.</p>
+      </div>
+      <div type="chapter" n="12">
+        <p>Ὕπνον ἀμέτρον μὴ θῇς ἐν ἑαυτῷ· ἐν δὲ ταῖς ὑπηρεσίαις, νηφόντως ἐργάζου ἐπί σοι πονηρόν·
+          καὶ προσεύχου ἀδιαλείπτως, εὐχαριστῶν τῷ Θεῷ· ὅτι ἀπέσπασέν σε ἀπὸ τῆς δουλείας τοῦ
+          διαβόλου, καὶ κατηξίωσέν σε ἔρχου, οὗ ἄγγελοι ποιοῦσιν.</p>
+      </div>
+      <div type="chapter" n="13">
+        <p>Μὴ ἐξουθενήσῃς ἀδελφόν, μήτε ἐν τῇ καρδίᾳ σου, μήτε ἐν τῇ γλώσσῃ σου. ἀλλ' ἔσχατον
+          πάντων, ἑαυτὸν εἶναι νόμιζε.</p>
+      </div>
+      <div type="chapter" n="14">
+        <p>Τέκνον, ὃ οὐκ ἔστι σοι χρεία, μὴ περιεργάζου.</p>
+      </div>
+      <div type="chapter" n="15">
+        <p>Ἐν θλίψεσι διαφόροις ὑπόμενε εὐχαρίστως διὰ τὴν μέλλουσαν ἀνταπόδοσιν.</p>
+      </div>
+      <div type="chapter" n="16">
+        <p>Ἔστω σοι τὸ ναί, ναί· καὶ τὸ οὔ, οὔ· Τέκνον, 
+          <milestone unit="folio" n="293"/> ὑπὲρ δὲ τῆς ἀληθείας δὲ ἐξαιρέτως, μέχρι
+          θανάτου, ἀγώνισαι· τὴν πίστιν τῆς Τριάδος φύλαξον, ἐν ἐλπίδι ἀγαθῇ.</p>
+      </div>
+      <div type="chapter" n="20">
+        <p>Τέκνον, ὅταν ταῦτα πάντα ποιήσῃς, ὅρα μὴ ὑψωθῇ ἡ καρδία σου· ἀλλ' εἰπὲ ἑαυτὸν ἀχρεῖον
+          δοῦλον· καὶ ὅτι ὃ ὤφειλον ποιῆσαι, πεποίηκα.</p>
+      </div>
+      <div type="chapter" n="17">
+        <p>Πρόσεχε σεαυτῷ μή ποτε γένηται κρυπτὸν ἀνόνημα ἐν τῇ καρδίᾳ σου πονηρόν· ὦ τέκνον, πάσῃ
+          φυλακῇ τηρεῖ σὴν καρδίαν· ἐκ γὰρ ταύτης ἔξοδοι ζωῆς.</p>
+      </div>
+      <div type="chapter" n="18">
+        <p>Ἃ προσετάγη σοι, ταῦτα διανοοῦ· οὐ γὰρ ἔστιν σοι τῶν ξένων καὶ ἀλλοτρίων χρεία ἔχειν τὴν μέριμναν.</p>
+      </div>
+      <div type="chapter" n="19">
+        <p>Πρὸ πάντων δὲ ἀγάπησον τὸν Θεὸν σου, ἐξ ὅλης τῆς καρδίας σου καὶ διανοίας σου· μετ' αὐτῶν
+          δέ, τὸν πλησίον σου ὡς ἑαυτόν.</p>
+      </div>
+      <div type="chapter" n="21">
+        <p>Οὕτως γὰρ ζῶν, καὶ οὕτως πολιτευόμενος, φυλαχθήσῃ καὶ τηρηθήσῃ ὑπὸ τοῦ ἀψευδοῦς Θεοῦ τοῦ
+          φήσαντος· ὁ ἀγαπῶν με τὰς ἐντολάς μου τηρήσει· κἀγὼ τηρήσω αὐτὸν ἑμαυτῷ, ᾧ ἡ δόξα καὶ τὸ
+          κράτος, σὺν Πατρὶ ἀνάρχῳ καὶ Πνεύματι ἁγίῳ, εἰς τοὺς αἰῶνας τῶν αἰώνων. Ἀμήν.</p>
+      </div>
+    </body>
+  </text>
+
+</TEI>

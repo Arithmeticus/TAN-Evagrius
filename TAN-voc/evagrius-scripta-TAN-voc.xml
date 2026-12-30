@@ -1611,8 +1611,15 @@
          <IRI>urn:isbn:978-2-204-12617-5</IRI>
          <IRI>tag:evagriusponticus.net,2012:scriptum:fogielman-2018</IRI>
          <name>Evagrius Ponticus and Fogielman 2017</name>
-         <name>fogielman 2018</name>
+         <name>fogielman 2017</name>
          <desc>Evagrius Ponticus. A Euloge: Les vices opposés aux vertus. Sources Chrétiennes 591. Paris: Les Éditions du Cerf, 2017. </desc>
+      </item>
+      <item>
+         <IRI>urn:isbn:978-2-204-16170-1</IRI>
+         <IRI>tag:evagriusponticus.net,2012:scriptum:fogielman-2024</IRI>
+         <name>Evagrius Ponticus and Fogielman 2024</name>
+         <name>fogielman 2024</name>
+         <desc>Evagrius Ponticus. Antirrhétique. Sources Chrétiennes 640. Paris: Les Éditions du Cerf, 2024. </desc>
       </item>
       <item>
          <IRI>urn:isbn:88-05-03731-1</IRI>
@@ -3155,6 +3162,11 @@
          <name>SC 451</name>
          <name>neyt 1997</name>
          <desc>Barsanuphius, John of Gaza, and Neyt, François. Correspondance: vol. 2, pt. 2, Aux cénobites, Lettres 399–616. Sources chrétiennes 451. Paris: Éditions du Cerf, 2001. </desc>
+      </item>
+      <item>
+         <IRI>tag:evagriusponticus.net,2012:scriptum:nara-2024</IRI>
+         <name>Nara 2023</name>
+         <desc>Evagrius Ponticus. 2024. Enunciados sobre a oração. Translated by João Carlos Nara Jr. 1ª edição. São Paulo, SP: Cultor de Livros.</desc>
       </item>
       <item>
          <IRI>tag:evagriusponticus.net,2012:scriptum:nešić-2013</IRI>
