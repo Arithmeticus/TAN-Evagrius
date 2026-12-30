@@ -131,16 +131,16 @@
          object="cpg2439"/>
       
       <!-- authorship agency, certainty -->
-      <claim adverb="possibly" verb="wrote" object="cpg2459 cpg2460 cpg2461 cpg2475 cpg2482 cpg6583a cpg6583b nocpg08"/>
+      <claim adverb="possibly" verb="wrote" object="cpg2459 cpg2460 cpg2461 cpg2475 cpg2482 nocpg08"/>
       <claim adverb="improbably" verb="wrote" object="cpg2440 cpg2446 cpg2449 cpg2465 cpg2467 cpg2468 cpg2469 cpg2470 cpg2471 
          cpg2472 cpg2473 cpg2474 cpg2476 cpg2478 cpg2479 cpg2481.1 cpg2481.2 cpg2481.3 cpg2481.4 cpg2481.5 
-         cpg2481.6 cpg2482a"/>
+         cpg2481.6 cpg2482a cpg6583a cpg6583b"/>
       <claim adverb="not" verb="wrote" object="cpg2462 cpg2466 cpg2480 cpg2483 nocpg01 cpg2484.3"/>
       <claim subject="apop-editors" verb="wrote" object="cpg2462"/>
       <claim subject="disc-editors" verb="wrote" object="cpg2483"/>
       <claim subject="Loukios" verb="wrote" object="nocpg01"/>
-      <claim subject="Nilus" adverb="possibly" verb="wrote" object="cpg2449 cpg6583a cpg6583b"/>
-      <claim subject="Hesychius_of_Jerusalem" adverb="possibly" verb="wrote" object="cpg6583a cpg6583b"/>
+      <claim subject="Nilus" adverb="possibly" verb="wrote" object="cpg2449"/>
+      <claim subject="Hesychius_of_Jerusalem" adverb="probably" verb="wrote" object="cpg6583a cpg6583b"/>
       <claim subject="Mark_the_Monk" verb="wrote" object="cpg2466"/>
       
       <!-- languages for works & versions -->
