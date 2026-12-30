@@ -37,6 +37,7 @@
     <resp roles="editor" who="kalvesmaki podbielski"/>
     <resp roles="transcriber" who="podbielski"/>
     
+    <change when="2024-11-24" who="kalvesmaki">Corrected breathing typo</change>
     <change when="2021-06-11" who="kalvesmaki">Started file</change>
     <change when="2021-12-31" who="kalvesmaki">Added comments that supply refs to F-P's edition</change>
     <to-do>
@@ -82,7 +83,7 @@
         <pb n="92"/>
         <div type="chapter" n="53"><!-- Α.β.33 --><ab>βέλος ἐστὶ νοητὸν τὸ πρῶτον ἐκ τοῦ παθητικοῦ μέρους τῆς ψυχῆς συνιστάμενον νόημα</ab></div>
         <pb n="94"/>
-        <div type="chapter" n="31, 32"><!-- Α.γ.11 --><ab>γεννητὸν ἐστὶ τὸ ἔκ τινος ὡς ἐκ πατρὸς γεννηθἐν· γεννητὸν δὲ τὸ ἔκ τινος ὡς δημιουργοῦ ποιηθέν</ab></div>
+        <div type="chapter" n="31, 32"><!-- Α.γ.11 --><ab>γεννητὸν ἐστὶ τὸ ἔκ τινος ὡς ἐκ πατρὸς γεννηθέν· γεννητὸν δὲ τὸ ἔκ τινος ὡς δημιουργοῦ ποιηθέν</ab></div>
       </div>
       <pb n="96"/>
       <div type="century" n="6">
@@ -146,7 +147,7 @@
       <div type="century" n="5">
         <div type="chapter" n="84">
           <div type="variant" n="1"><!-- Α.ν.46 --><ab>ναός ἐστι νοητὸς νοῦς καθαρὸς τὴν πολυποίκιλον τέως σοφίαν τοῦ Θεοῦ καθιδρυμένην ἔχων ἐν ἑαυτῷ</ab></div>
-          <div type="variant" n="2"><!-- Α.ν.47 --><ab>ναὸς δἐ Θεοῦ ὁ τῆς ἁγίας μονάδος θεατής</ab></div>
+          <div type="variant" n="2"><!-- Α.ν.47 --><ab>ναὸς δὲ Θεοῦ ὁ τῆς ἁγίας μονάδος θεατής</ab></div>
         </div>
         <div type="chapter" n="13"><!-- Α.ν.48 --><ab>νεφέλη ἐστὶ νοητὴ φύσις λογικὴ τοὺς ὑποδεεστέρους παρὰ Θεοῦ ποτίζειν πεπιστουμένη</ab></div>
         <pb n="165"/>

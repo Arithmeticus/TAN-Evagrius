@@ -45,116 +45,6 @@
     <body affects-element="work">
         <!-- PRIMARY WORKS -->
         <item>
-            <IRI>tag:evagriusponticus.net,2015:nocpg01</IRI>
-            <name>Loukios</name>
-            <name xml:lang="eng">Letter of Loukios</name>
-            <name>nocpg01</name>
-            <desc>Included in this corpus because of its importance for contextualizing the
-                Antirrhetikos, and because it has no CPG number.</desc>
-        </item>
-        <item affects-element="version">
-            <IRI>tag:evagriusponticus.net,2015:nocpg01:version:ara</IRI>
-            <name>Arabic translation of Loukios</name>
-            <name>nocpg01-ara</name>
-        </item>
-        <item>
-            <IRI>tag:evagriusponticus.net,2015:nocpg02</IRI>
-            <name xml:lang="eng">14 Chapters</name>
-            <name>nocpg02</name>
-            <desc>Fourteen chapters.</desc>
-            <desc>Part of the pseudo-supplement to the Kephalaia Gnostika (BL Add. 14578, fols.
-                148v-149; Frankenberg ed. 460-68 [nos. 44-57]; also in Armenian). See also Skemmata
-                (CPG 2433).</desc>
-        </item>
-        <item affects-element="version">
-            <IRI>tag:evagriusponticus.net,2015:nocpg02:version:syr</IRI>
-            <name>Syriac translation of 14 Chapters</name>
-            <name>nocpg02-syr</name>
-        </item>
-        <item affects-element="version">
-            <IRI>tag:evagriusponticus.net,2015:nocpg02:version:hye</IRI>
-            <name>Armenian translation of 14 Chapters</name>
-            <name>nocpg02-hye</name>
-        </item>
-        <item>
-            <IRI>tag:evagriusponticus.net,2015:nocpg03</IRI>
-            <name>Def</name>
-            <name>Def.</name>
-            <name xml:lang="eng">Definitions</name>
-            <name>nocpg03</name>
-            <desc>Twelve brief chapters culled from Doctrina Patrum §34. See Casiday, Evagrius
-                Ponticus 183–84</desc>
-        </item>
-        <item>
-            <IRI>tag:evagriusponticus.net,2015:nocpg04</IRI>
-            <name>Exc.</name>
-            <name>Exc</name>
-            <name xml:lang="eng">Excerpts</name>
-            <name>nocpg04</name>
-            <desc>Paris BN 2748, ff. 153–83v, published by Muyldermans. Of the 69 chapters, 53 are
-                drawn from other chapters in the corpus. See Casiday, Evagrius Ponticus
-                172–73</desc>
-        </item>
-        <item>
-            <IRI>tag:evagriusponticus.net,2015:nocpg05</IRI>
-            <name>Sch. Ac.</name>
-            <name xml:lang="eng">Scholia on Acts</name>
-            <name xml:lang="lat">Scholia in Acta apostolorum</name>
-            <name>nocpg05</name>
-            <desc>Fragment preserved on Acts 10:11-12; edited in Cramer’s Catenæ græcorum patrum in
-                novum testamentum, 3:177</desc>
-        </item>
-        
-        <item>
-            <IRI>tag:evagriusponticus.net,2015:nocpg06</IRI>
-            <name>Instr</name>
-            <name xml:lang="eng">Word of Instruction</name>
-            <name xml:lang="fra">Parole d'Instruction</name>
-            <name>nocpg06</name>
-            <desc>Eighteen kephalaia preserved in Barb. gr. 515 and in various Armenian manuscripts.
-                Because these kephalaia were presented in the context of Muyldermans's studies on
-                the Capita cognoscitiva (CPG 2433), and because they did not feature in the KG
-                supplements, they have been overlooked by modern cataloguing efforts.</desc>
-        </item>
-        <item affects-element="version">
-            <IRI>tag:evagriusponticus.net,2015:nocpg06:version:hye</IRI>
-            <name>Armenian translation of Word of Instruction</name>
-            <name>nocpg06-hye</name>
-        </item>
-        
-        <item>
-            <IRI>tag:evagriusponticus.net,2015:nocpg07</IRI>
-            <name xml:lang="eng">Beginning of Knowledge</name>
-            <name xml:lang="lat">Principium scientiae veritatis in anima (est) motio eius a Spiritu
-                sancto</name>
-            <name>nocpg07</name>
-            <desc>A block of nine kephalaia, preserved in Syriac, the Armenian KG Supplement (nos.
-                13-22) and Armenian letter 24. The title is identical to Disciples 191, and
-                kephalaia nos. 1, 5, 6, and 7 correspond to Disciples 192, 220, 221, and 222 in the
-                Greek. Gehin inferred that the other five kephalaia must be part of the same work,
-                so he included nos. 2, 3, 4, 8, and 9 in his edition of Disciples, numbering them
-                218-222. But a distinct feature of Disciples is that it closes with kephalaia that
-                can be found elsewhere, suggesting that the author of Disciples drew from other
-                collections, such as the present one, not the other way around. The preservation of
-                these nine kephalaia en bloc in four Syriac manuscripts and a number of Armenian
-                ones suggests that this short work circulated as a whole, and was the subject of
-                excerption by the complier of the Disciples.</desc>
-        </item>
-        <item affects-element="version">
-            <IRI>tag:evagriusponticus.net,2015:nocpg07:version:syr</IRI>
-            <name>Syriac translation of Beginning of Knowledge</name>
-            <name>nocpg07-syr</name>
-        </item>
-        <item affects-element="version">
-            <IRI>tag:evagriusponticus.net,2015:nocpg07:version:hye</IRI>
-            <name>Armenian translation of Beginning of Knowledge</name>
-            <name>nocpg07-hye</name>
-        </item>
-        
-        
-        
-        
-        <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2430</IRI>
             <IRI>tag:evagriusponticus.net,2015:tlg4110.001</IRI>
             <IRI>tag:evagriusponticus.net,2015:tlg4110.X01</IRI>
@@ -165,13 +55,14 @@
             <name xml:lang="lat">Practicus et epistula ad Anatolium</name>
             <name>cpg2430</name>
             <desc>The Praktikos contains 100 chapters discussing foundational discipline of the
-                ascetic life, namely fighting the passions and their attendant demons. It is
+                ascetic life, namely, fighting the passions and their attendant demons. It is
                 prefaced by a letter to Anatolius (otherwise unknown). The work, considered one of
                 his most important, is the first of a trilogy that continues with the Gnostikos and
-                the Kephalaia gnostika. Unusually, numerous manuscripts both attest to the original
-                Greek and attribute the work to Evagrius, rather than reassigning it to Nilus or
-                another less controversial author. The Praktikos exercised an enormous influence on
-                Christian monastic asceticism in the medieval period.</desc>
+                the Kephalaia gnostika. Numerous manuscripts both attest to the original Greek and
+                attribute the work to Evagrius, rather than reassigning it to Nilus or another less
+                controversial author, likely because the 5th-c. historians Socrates and Gennadius
+                had already indicated he was the author. The Praktikos exercised an enormous
+                influence on Christian monastic asceticism in the medieval period.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2430:version:lat-vetus</IRI>
@@ -234,6 +125,7 @@
             <IRI>tag:evagriusponticus.net,2015:cpg2430:version:kat</IRI>
             <name>Georgian translation of Praktikos</name>
             <name>cpg2430-kat</name>
+            <desc>Only kephalaia 1-16 are extant.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2430:version:ara</IRI>
@@ -258,11 +150,12 @@
             <name>Gnostikos</name>
             <name xml:lang="lat">Gnosticus</name>
             <name>cpg2431</name>
-            <desc>The Gnostikos, a treatise comprising 50 chapters, treats objects of knowledge,
-                and the foundations of spiritual observation. It is the second part of a trilogy
-                that begins with the Praktikos and concludes with the Kephalaia gnostika. It survives
-                only partially in Greek, via quotations and compilations.
-            </desc>
+            <desc>The Gnostikos, a treatise comprising 50 chapters, treats objects of knowledge, and
+                the foundations of spiritual observation. It is directed toward the teacher of those
+                who are on the road. As received, it is the second part of a trilogy that begins
+                with the Praktikos and concludes with the Kephalaia gnostika. Attributed to Evagrius
+                by the fifth-century historians Socrates and Gennadius, it survives only partially
+                in Greek, via quotations and compilations. </desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2431:version:lat</IRI>
@@ -319,13 +212,14 @@
             <name xml:lang="eng">Kephalaia gnostika</name>
             <name xml:lang="lat">Capita gnostica</name>
             <name>cpg2432</name>
-            <desc>The Kephalaia gnostika comprises 540 chapters (90 chapters in six "centuries")
-                discussing the highest levels of spiritual and natural observation. The work, which
-                is the final part of a trilogy that begins with the Praktikos and the Gnostikos, is
-                marked by philosophical erudition and is written cryptically. It is generally
-                considered to be a core text behind the condemnations of Origen in 553. Because of
-                how little survives in Greek, the Syriac translations are key, especially the
-                so-called unexpurgated version (termed version S2). </desc>
+            <desc>The Kephalaia gnostika, perhaps Evagrius's most controversial and difficult work,
+                comprises 540 chapters (90 chapters in six "centuries") discussing the highest
+                levels of spiritual and natural observation. The work, received as the final part of
+                a trilogy that begins with the Praktikos and the Gnostikos, is marked by
+                philosophical erudition and is written cryptically. It is generally considered to be
+                a core text behind the condemnations of Origen in 553. Because of only one fourth
+                survives in Greek fragments, the Syriac translations are key, especially the
+                so-called unexpurgated version (called version S2). </desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2432:version:syr:s1</IRI>
@@ -360,6 +254,73 @@
                 translation of the Kephalaia Gnostika at BL Add. 14,578</name>
             <name>cpg2432-grc-1912</name>
         </item>
+        
+        
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:cpg2432a</IRI>
+            <name xml:lang="eng">Complements to the Kephalaia gnostika</name>
+            <name>cpg2432a</name>
+            <desc>Because each century in the Kephalaia gnostika consists of only 90 chapters, the
+                full work appears to be sixty short of the six hundred chapters promised. The Syriac
+                text commented on by Babai the Great (classified as CPG 2432a1) includes sixty
+                complementary kephalaia (CPG 2432a1). Nos. 1-23, 26-42 come from the Skemmata (CPG
+                2433); nos. 24 and 25, from CPG 2450; nos. 43, 58-60, from CPG 2432a3a; and 44-57,
+                from CPG 2432a3b. </desc>
+            <desc>In the Armenian counterpart to the Syriac (classified as CPG 2432a2), nos. 1-13a
+                come from CPG 2432a3b; nos. 13b through 22, from CPG 2432a3a; nos. 23-53, from CPG
+                2433; nos. 54-55, from CPG 2450; nos. 56-60, from CPG 2476.</desc>
+        </item>
+        
+
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:cpg2432a3a</IRI>
+            <name xml:lang="eng">Beginning of Knowledge</name>
+            <name xml:lang="lat">Capitula X, principium scientiae</name>
+            <name xml:lang="lat">Principium scientiae veritatis in anima (est) motio eius a Spiritu
+                sancto</name>
+            <name>cpg2432a3a</name>
+            <desc>A block of ten kephalaia (sometimes presented as a title plus nine kephalaia),
+                preserved in Syriac, the Armenian KG Supplement (nos. 13-22) and Armenian letter 24.
+                The preservation of these ten kephalaia en bloc in four Syriac manuscripts and a
+                number of Armenian ones suggests that this short work circulated as a whole. Nos. 1,
+                2, 5, 9, and 10 were excerpted by the author/editor of Disciples (Disciples
+                191-195), and are the only parts to survive in Greek. </desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2432a3a:version:syr</IRI>
+            <name>Syriac translation of Beginning of Knowledge</name>
+            <name>cpg2432a3a-syr</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2432a3a:version:hye</IRI>
+            <name>Armenian translation of Beginning of Knowledge</name>
+            <name>cpg2432a3a-hye</name>
+        </item>
+        
+
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:cpg2432a3b</IRI>
+            <name xml:lang="eng">14 Chapters</name>
+            <name xml:lang="lat">Capitula XIV</name>
+            <name>cpg2432a3b</name>
+            <desc>Fourteen chapters.</desc>
+            <desc>Part of the pseudo-supplement to the Kephalaia Gnostika (BL Add. 14578, fols.
+                148v-149; Frankenberg ed. 460-68 [nos. 44-57]; also in Armenian). See also CPG 2432a.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2432a3b:version:syr</IRI>
+            <name>Syriac translation of 14 Chapters</name>
+            <name>cpg2432a3b-syr</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2432a3b:version:hye</IRI>
+            <name>Armenian translation of 14 Chapters</name>
+            <name>cpg2432a3b-hye</name>
+        </item>
+        
+        
+        
+        
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2433</IRI>
             <name xml:lang="eng">Skemmata</name>
@@ -412,9 +373,9 @@
             <name>Antirrhetikos</name>
             <name xml:lang="lat">Antirrheticus</name>
             <name>cpg2434</name>
-            <desc>Lists of Scriptures that are effective in combatting the eight passions. The text
-                is organized according to the eight passions with scriptures listed according to
-                their biblical order.</desc>
+            <desc>Lists of Scriptures that are effective in combatting the eight passions. This long
+                text is organized in eight books, each assigned to one of the passion. Scriptures
+                are presented in biblical order.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2434:version:lat</IRI>
@@ -435,11 +396,10 @@
             <IRI>tag:evagriusponticus.net,2015:cpg2434:version:kat</IRI>
             <name>Georgian translation of Antirrh.</name>
             <name>cpg2434-kat</name>
-            <desc>In one tradition (seventeen mss.), each of the eight chapters are preceded by the
-            corresponding part of Eight Spirits (CPG 2451), and presented as a treatise by Maximus
-            Confessor, prefaced by a letter that is a mixture of the preface to the Antirrhetikos,
-            Letter 4, and the Catechesis of Theodore Stoudites.
-            </desc>
+            <desc>The Georgian version, attributed to St. Maximus the Confessor (perhaps by the
+                translator himself, Euthymius the Hagiorite), combines both the Antirrhetikos and
+                the Eight Thoughts (B version, from De gula and De luxuria), and is completely
+                independent of the Syriac-Armenian line of translation.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2434:version:sog</IRI>
@@ -457,9 +417,10 @@
             <name xml:lang="lat">Sententiae ad monachos</name>
             <name>cpg2435</name>
             <desc>A set of 137 chapters on the monastic life, written in distychs, in imitation of
-                the Proverbs, directed probably to a monastic community in Jerusalem associated with
-                Melania and Rufinus. Evagrius discusses matters foundational to the coenobitic
-                monastic life, so the material resembles, in some ways, a rule.</desc>
+                the Proverbs (like CPG 2464a and 2477), directed probably to a monastic community in
+                Jerusalem associated with Melania and Rufinus. Evagrius discusses matters
+                foundational to the coenobitic monastic life, so the material resembles, in some
+                ways, a rule.</desc>
             <desc>Often associated with CPG 2436 under the designation 'The Mirrors.'</desc>
         </item>
         <item affects-element="version">
@@ -503,11 +464,12 @@
             <name xml:lang="eng">Chapters to a Virgin</name>
             <name xml:lang="lat">Sententiae ad Virginem</name>
             <name>cpg2436</name>
-            <desc>56 sentences of spiritual instruction addressed to a virgin (unnamed, but probably
-                an associate of Melania and Rufinus), written in distychs, in imitation of the
-                Proverbs. Evagrius discusses matters foundational to the coenobitic monastic life
-                for women, so the material resembles, in some ways, a rule.</desc>
-            <desc>Often associated with CPG 2435 under the designation 'The Mirrors.'</desc>
+            <desc>Fifty-six sentences of spiritual instruction addressed to a virgin (unnamed, but
+                probably an associate of Melania and Rufinus), written in distychs, in imitation of
+                the Proverbs (like CPG 2464a and 2477). Evagrius discusses matters foundational to
+                the coenobitic monastic life for women, so the material resembles, in some ways, a
+                rule.</desc>
+            <desc>Often associated with CPG 2435 under the designation "The Mirrors."</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2436:version:lat</IRI>
@@ -533,15 +495,13 @@
             <name xml:lang="eng">62 Letters</name>
             <name xml:lang="lat">Epistula lxii</name>
             <name>cpg2437</name>
-            <desc>The majority of Evagrius's extant letters survive in a corpos of 62 letters of
+            <desc>The majority of Evagrius's extant letters survive in a corpus of 62 letters of
                 various lengths, all providing spiritual counsel to various figures such as Rufinus,
-                St. Melania the Elder, St. Gregory Nazianzus, Bp. John of Jerusalem. These survive
-                entirely in Syriac, with fragmentary survival in Greek. Some letters may actually be
-                extracts that were, for one reason or another, included in his letters. The Armenian
-                translation of the corpus is restricted to thirty letters, and is framed as if a
-                correspondence between Evagrius and Melania. For letters not included in this
-                corpus, see CPG 2438, 2439; cover letters to other treatises, e.g., CPG 2430, 2434.
-            </desc>
+                St. Melania the Elder, St. Gregory Nazianzus, Bp. John of Jerusalem. The letters,
+                which feature a considerable amount of material that he used in other works, survive
+                entirely in Syriac, and only fragmentarily in Greek. For letters not included in
+                this corpus, see CPG 2438, 2439; and letters attached to other treatises, e.g., CPG
+                2430, 2434. </desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2437:version:syr</IRI>
@@ -552,6 +512,14 @@
             <IRI>tag:evagriusponticus.net,2015:cpg2437:version:hye</IRI>
             <name>Armenian translation of Ep.</name>
             <name>cpg2437-hye</name>
+            <desc>The Armenian translation of the corpus is restricted to thirty letters, and is
+                framed as if a correspondence between Evagrius and Melania. </desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2437:version:kat</IRI>
+            <name>Georgian translation of Ep.</name>
+            <name>cpg2437-kat</name>
+            <desc>Partially translated; see Tkebuchava 2023.</desc>
         </item>
         
         <item>
@@ -563,11 +531,12 @@
             <name>cpg2438</name>
             <desc>Evagrius's longest and presumably last extant letter. It deals extensively with
                 Christology and the act of letter writing, as well as the apokatastasis (the
-                restoration of all things at the end of time). Although one Syriac MS describes the
-                recipient as Melania the Elder (attested in Jerome's 'ad eam'?), this is generally
-                regarded as incorrect. See the arguments of Bunge (in his German translation), who
-                considers Rufinus to be more likely. The first half of the letter is extant in BL
-                Add. 14,578 whereas the second half is extant only in BL Add. 17,192.</desc>
+                restoration of all things at the end of time). Although one Syriac manuscript
+                describes the recipient as Melania the Elder (attested in Jerome's "ad eam"?), this
+                is generally regarded as incorrect. See the arguments of Bunge (in his German
+                translation), who considers Rufinus to be more likely. The first half of the letter
+                is extant in BL Add. 14,578 whereas the second half is extant only in BL Add.
+                17,192.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2438:version:syr</IRI>
@@ -586,9 +555,9 @@
             <name xml:lang="lat">Sermo sive dogmatica epistula de sanctissima trinitate</name>
             <name>cpg2439</name>
             <desc>Evagrius's earliest datable letter, dealing with Trinitarian doctrine and his
-                flight from Pontus, among other things. Conventionally, the letter is thought to
-                have been written around 380 to a community in Caesarea, and reflects Evagrius's
-                tutelage with Gregory of Nazianzus during the latter's stormy tenure in
+                flight (from a place unspecified), among other things. Conventionally, the letter is
+                thought to have been written around 380 to a community in Caesarea, and reflects
+                Evagrius's tutelage with Gregory of Nazianzus during the latter's stormy tenure in
                 Constantinople. Kalvesmaki has argued (2012) that the letter was addressed to
                 Constantinopolitans, and so was written after 381.</desc>
         </item>
@@ -649,6 +618,15 @@
                 ἡσυχίαν τούτων παράθεσις</name>
             <name>cpg2441-hye</name>
         </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2441:version:kat</IRI>
+            <name>Georgian translation of Hypotyposis</name>
+            <name>Georgian translation of Foundations</name>
+            <name>Georgian translation of Ὑπωτύπωσις ἢ Τῶν κατὰ μοναχῶν πραγμάτων τὰ αἰτία, καὶ ἡ καθ᾿
+                ἡσυχίαν τούτων παράθεσις</name>
+            <name>cpg2441-kat</name>
+            <desc>Partially translated; see Tkebuchava 2021, 2023.</desc>
+        </item>
         
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2442</IRI>
@@ -661,7 +639,15 @@
             <name>cpg2442</name>
             <desc>Collection of 33 chapters relating physical and spiritual ailments to each other.
                 The first sixteen are aphoristic definitions of physical maladies, interpreted
-                spiriptually. The last seventeen are definitions drawn from the book of Proverbs.</desc>
+                spiritually. The last seventeen are definitions drawn from the book of Proverbs.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2442:version:syr</IRI>
+            <name>cpg2442-syr</name>
+            <name xml:lang="grc">Syriac translation of Κεφάλαια λγʹ κατ᾿ ἀκολουθίαν</name>
+            <name xml:lang="eng">Syriac translation of Thirty-Three Chapters</name>
+            <name>Syriac translation of Chapters 33</name>
+            <name xml:lang="lat">Capitula xxxiii (definitiones passionum animae rationalis)</name>
         </item>
         
         <item>
@@ -669,15 +655,13 @@
             <IRI>tag:evagriusponticus.net,2015:tlg4110.016</IRI>
             <name>Sent alph I</name>
             <name>Sent. alph. I</name>
-            <name xml:lang="grc">Κεφάλαια ἢ παραίνεσις</name>
-            <name xml:lang="eng">Paraeneticus</name>
             <name>Maxims 1</name>
-            <name xml:lang="lat">Capita paraenetica</name>
             <name>cpg2443</name>
             <desc>Three works, CPG 2443 through 2445, are very similar, comprising 24, 24, and 26
                 proverbs, respectively. These brief texts resemble other ancient Christian
                 collections of proverbs, many of which originate with non-Christian authors, but
-                adapted to a Christian context.</desc>
+                adapted to a Christian context. For specifically, Evagrius writes in the mode
+                of the Pythagorean maxims, highly compressed gnomic sayings.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2443:version:syr</IRI>
@@ -688,6 +672,34 @@
             <IRI>tag:evagriusponticus.net,2015:cpg2443:version:hye</IRI>
             <name>Armenian translation of Sent. alph. I</name>
             <name>cpg2443-hye</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2443:version:chu-hes</IRI>
+            <name>Oldest Hesychian Old Church Slavonic translation of Sent. alph. I</name>
+            <name>cpg2443-chu-hes</name>
+            <desc>Tenth-century translation in the so-called Knjažeski Izbornik (Princely
+                Collection), attested in Izbornik 1076 (one of the oldest extant Slavic 
+                manuscripts), based on a Greek manuscript that attributed the work to
+                Hesychius.  See Miltenova 2011.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2443:version:chu-nil</IRI>
+            <name>Oldest Nilian Old Church Slavonic translation of Sent. alph. I</name>
+            <name>cpg2443-chu-nil</name>
+            <desc>Tenth-century translation based on a Greek manuscript that attributed the work to
+                Nilus. See Miltenova 2011.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2443:version:chu-2</IRI>
+            <name>Medieval Old Church Slavonic translation of Sent. alph. I</name>
+            <name>cpg2443-chu-2</name>
+            <desc>Thirteenth/fourteenth translation, associated with MS Hilander 382. See Miltenova 2011.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2443:version:chu-3</IRI>
+            <name>Old miscellany-based Old Church Slavonic translation of Sent. alph. I</name>
+            <name>cpg2443-chu-3</name>
+            <desc>Translation associated with the Slavic Pčela (the Bee) miscellany. See Miltenova 2011.</desc>
         </item>
         
         <item>
@@ -782,6 +794,7 @@
             <IRI>tag:evagriusponticus.net,2015:cpg2447:version:kat</IRI>
             <name>Georgian translation of Eul.</name>
             <name>cpg2447-kat</name>
+            <desc>Only a portion of the preface remains.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2447:version:ara</IRI>
@@ -836,6 +849,8 @@
             <IRI>tag:evagriusponticus.net,2015:cpg2448:version:kat</IRI>
             <name>Georgian translation of Vices</name>
             <name>cpg2448-kat</name>
+            <desc>Has six antithetical pairs instead of nine. Preserved
+                in O/Sin. georg. 35, 32v-35v.</desc>
         </item>
         
         <item>
@@ -859,6 +874,13 @@
             <IRI>tag:evagriusponticus.net,2015:cpg2449:version:hye</IRI>
             <name>Armenian translation of On Masters and Disciples</name>
             <name>cpg2449-hye</name>
+            <desc>Translation of the original Greek.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2449:version:hye2</IRI>
+            <name>Second Armenian translation of On Masters and Disciples</name>
+            <name>cpg2449-hye2</name>
+            <desc>Translation of the Syriac translation.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2449:version:ara</IRI>
@@ -888,13 +910,24 @@
             <name>Syriac translation of Thoughts</name>
             <name>cpg2450-syr</name>
         </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2450:version:ara</IRI>
+            <name>Arabic translation of Thoughts</name>
+            <name>cpg2450-ara</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2450:version:kat</IRI>
+            <name>Georgian translation of Thoughts</name>
+            <name>cpg2450-kat</name>
+            <desc>Partially translated; see Tkebuchava 2023.</desc>
+        </item>
         
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2451</IRI>
             <IRI>tag:evagriusponticus.net,2015:tlg4110.023</IRI>
+            <name>Eight Thoughts</name>
             <name xml:lang="grc">Περὶ τῶν οκτῶ πνευμάτων τῆς πονηρίας</name>
             <name xml:lang="eng">The Eight Spirits of Wickedness</name>
-            <name>Eight Thoughts</name>
             <name xml:lang="lat">De octo spiritibus malitiae</name>
             <name>cpg2451</name>
             <desc>A brief but rich treatise of eight chapters, one for each evil thought (in this
@@ -908,6 +941,12 @@
             <IRI>tag:evagriusponticus.net,2015:cpg2451:version:lat</IRI>
             <name>Latin translation of Περὶ τῶν οκτῶ πνευμάτων τῆς πονηρίας</name>
             <name>cpg2451-lat</name>
+            <name>cpg2451-lat1</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2451:version:lat2</IRI>
+            <name>Second Latin translation of Περὶ τῶν οκτῶ πνευμάτων τῆς πονηρίας</name>
+            <name>cpg2451-lat2</name>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2451:version:syr</IRI>
@@ -956,7 +995,7 @@
             <name xml:lang="lat">De oratione</name>
             <name>cpg2452</name>
             <desc>One of Evagrius's most widely read treatises, consisting of a prologue and 153
-                chapters on prayer. The work is credited to Nilus in the Byzantine manuscript
+                enumerated chapters on prayer. The work is credited to Nilus in the Byzantine manuscript
                 tradition.</desc>
         </item>
         <item affects-element="version">
@@ -999,13 +1038,16 @@
             <name>Ninth-century Georgian translation of On Prayer</name>
             <name>cpg2452-kat</name>
             <name>cpg2452-kat1</name>
-            <desc>Ninth-century translation from the Arabic.</desc>
+            <desc>Ninth-century translation from the Arabic. The manuscript (NCM H-622, 57r-61v)
+            contains only 48 of the 153 kephalaia.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2452:version:kat:2</IRI>
             <name>Eleventh-century Georgian translation of On Prayer</name>
             <name>cpg2452-kat2</name>
-            <desc>Eleventh-century translation from the Greek.</desc>
+            <desc>Eleventh-century translation from the Greek, argued by Kochlamazashvili to be by
+                Ephrem Mtsire (the Lesser). Preserved in NCM A-60 (XIII century), 130v-138r (pp.
+                270-285)</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2452:version:ara</IRI>
@@ -1043,7 +1085,9 @@
             <name xml:lang="eng">Three Chapters on Prayer</name>
             <name xml:lang="lat">Capita tria de oratione</name>
             <name>cpg2453</name>
-            <desc>First chapter is taken from the Hypotyposis (CPG 2441).</desc>
+            <desc>CPG 2453 refers to a set of three kephalaia. The first is from Hypotyposis (CPG
+                2441), and the last two are considered inauthentic by Géhin (Revue des Etudes
+                Byzantines 57 [1999]: 310).</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2453:version:syr</IRI>
@@ -1068,6 +1112,12 @@
             <name>Syriac translation of Exhortations to Monks</name>
             <name>cpg2454-syr</name>
         </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2454:version:kat</IRI>
+            <name>Georgian translation of Exhortations to Monks</name>
+            <name>cpg2454-kat</name>
+            <desc>Partially translated; see Tkebuchava 2023.</desc>
+        </item>
         
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2455</IRI>
@@ -1087,14 +1137,18 @@
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2456</IRI>
             <IRI>tag:evagriusponticus.net,2015:tlg4110.028</IRI>
+            <name>Sch Prov</name>
+            <name>Sch. Prov.</name>
             <name>Comm Prov</name>
             <name>Comm. Prov.</name>
+            <name xml:lang="eng">Scholia on Proverbs</name>
             <name xml:lang="eng">Commentary on the Proverbs</name>
             <name xml:lang="eng">Commentary on Proverbs</name>
+            <name xml:lang="grc">Σχόλια εἰς τὰς Παροιμίας</name>
+            <name xml:lang="lat">Scholia in Proverbia</name>
             <name xml:lang="lat">Expositio in Proverbia Salomonis</name>
             <name>cpg2456</name>
-            <desc>This CPG number should be avoided, in favor of 2458.4, the scholia on Proverbs.
-                There is no evidence that Evagrius wrote a systematic commentary on Proverbs</desc>
+            <desc>Collection of 384 scholia on the book of Proverbs.</desc>
         </item>
         
         <item>
@@ -1104,8 +1158,9 @@
             <name xml:lang="eng">Commentary on the Parables and the Proverbs</name>
             <name xml:lang="lat">Expositio in Parabolas et in Proverbia Salomonis</name>
             <name>cpg2457</name>
-			<desc>A collection of 28 sentences glossing words found in Proverbs. Survives in Syriac and
-			Greek (Ambrosianus C 69 sup. [16th c.], fol. 211).</desc>
+            <desc>A collection of 28 sentences glossing words found in Proverbs. Survives in Syriac
+                and Greek (Monacensis gr. 230 [13th c.], 296rv; Ambrosianus C 69 sup. [16th c.],
+                fol. 211).</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2457:version:syr</IRI>
@@ -1164,13 +1219,13 @@
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2458.4</IRI>
             <IRI>tag:evagriusponticus.net,2015:tlg4110.030</IRI>
-            <name>Sch Prov</name>
-            <name>Sch. Prov.</name>
-            <name xml:lang="grc">Σχόλια εἰς τὰς Παροιμίας</name>
-            <name xml:lang="eng">Scholia on Proverbs</name>
-            <name xml:lang="lat">Scholia in Proverbia</name>
+            <!--<name>Sch Prov</name>-->
+            <!--<name>Sch. Prov.</name>-->
+            <!--<name xml:lang="grc">Σχόλια εἰς τὰς Παροιμίας</name>-->
+            <!--<name xml:lang="eng">Scholia on Proverbs</name>-->
+            <!--<name xml:lang="lat">Scholia in Proverbia</name>-->
             <name>cpg2458.4</name>
-            <desc>Collection of 384 scholia on the book of Proverbs. The work survives whole.</desc>
+            <desc>This CPG number should be avoided, in favor of 2456.</desc>
         </item>
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2458.5</IRI>
@@ -1194,7 +1249,8 @@
             <name>cpg2458.6</name>
             <desc>Several lengthy scholia survive. The original shape of this work remains murky,
                 because many scholia are atypically lengthy, and only select parts of Luke are
-                discussed.</desc>
+                discussed. Scholion 1 is identical to Disciples 199 - 206 and scholion 2, to 
+                Disciples 207.</desc>
         </item>
         
         <item>
@@ -1234,6 +1290,9 @@
             <name>Lord's Prayer</name>
             <name xml:lang="lat">Expositio in orationem dominicam</name>
             <name>cpg2461</name>
+            <desc>This explication of the Our Father survives only in Bohairic Coptic, in an
+                exegetical chain. Framed as a letter by Evagrius to "Your Charity," each phrase in
+                the prayer is paraphrased.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2461:version:cop</IRI>
@@ -1263,11 +1322,29 @@
             <name>Imitation Cant.</name>
             <name xml:lang="lat">Ad imitationem Cantici canticorum</name>
             <name>cpg2463</name>
+            <desc>A collection of ten kephalaia written in imitation of the book of the Song of
+                Songs (see also CPG 2463, 2464a, and 2477).</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2463:version:ara</IRI>
             <name>Arabic translation of On the Imitation of the Song of Songs</name>
             <name>cpg2463-ara</name>
+        </item>
+        
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:cpg2464</IRI>
+            <name xml:lang="eng">Toward an Imitation of Ecclesiastes</name>
+            <name xml:lang="eng">Imitation of Ecclesiastes</name>
+            <name>Imitation Eccles.</name>
+            <name xml:lang="lat">Ad imitationem Ecclesiastae</name>
+            <name>cpg2464</name>
+            <desc>A collection of eight kephalaia written in imitation of 
+                the book of Ecclesiastes (see also CPG 2463, 2464a, and 2477).</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2464:version:ara</IRI>
+            <name>Arabic translation of On the Imitation of Ecclesiastes</name>
+            <name>cpg2464-ara</name>
         </item>
         
         <item>
@@ -1278,25 +1355,13 @@
             <name xml:lang="lat">Ex Proverbiis Salomon</name>
             <name xml:lang="lat">Ad imitationem Proverbiorum</name>
             <name>cpg2464a</name>
+            <desc>A collection of four kephalaia written in imitation of 
+                the book of Proverbs (see also CPG 2463, 2464, and 2477).</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2464a:version:ara</IRI>
             <name>Arabic translation of On the Imitation of Proverbs</name>
             <name>cpg2464a-ara</name>
-        </item>
-        
-        <item>
-            <IRI>tag:evagriusponticus.net,2015:cpg2464</IRI>
-            <name xml:lang="eng">Toward an Imitation of Ecclesiastes</name>
-            <name xml:lang="eng">Imitation of Ecclesiastes</name>
-            <name>Imitation Eccles.</name>
-            <name xml:lang="lat">Ad imitationem Ecclesiastae</name>
-            <name>cpg2464</name>
-        </item>
-        <item affects-element="version">
-            <IRI>tag:evagriusponticus.net,2015:cpg2464:version:ara</IRI>
-            <name>Arabic translation of On the Imitation of Ecclesiastes</name>
-            <name>cpg2464-ara</name>
         </item>
         
         <item>
@@ -1313,8 +1378,23 @@
             <name xml:lang="eng">Humility</name>
             <name xml:lang="lat">De humilitate</name>
             <name>cpg2466</name>
-            <desc>This work on humility is now regarded as a work of Marcian of Bethlehem, CPG
+            <desc>This work on humility is now regarded as a work of Mark the Monk, CPG
                 3889.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2466:version:recension-1</IRI>
+            <name>Short recension of On Humility</name>
+            <name>cpg2466 short recension</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2466:version:recension-2</IRI>
+            <name>Long recension of On Humility</name>
+            <name>cpg2466 long recension</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2466:version:recension-3</IRI>
+            <name>Greek adaptation of On Humility</name>
+            <name>cpg2466 adaptation</name>
         </item>
         
         <item>
@@ -1322,20 +1402,38 @@
             <name xml:lang="eng">Fasting</name>
             <name xml:lang="lat">De ieiunio</name>
             <name>cpg2467</name>
+            <desc>This short work on fasting exists in two recensions: a longer one of seventeen
+                chapters, extant only in Syriac, and a shorter, attested fragmentarily in Greek and
+                Syriac. The shorter recension travels in Syriac texts ascribed to St. Isaiah of
+                Sketis.</desc>
         </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2467:version:recension-1</IRI>
+            <name>Long recension of On Fasting</name>
+            <name>cpg2467 long recension</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2467:version:recension-2</IRI>
+            <name>Short recension of On Fasting</name>
+            <name>cpg2467 short recension</name>
+        </item>
+
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2468</IRI>
             <name xml:lang="eng">Silence</name>
             <name xml:lang="lat">De silentio</name>
             <name>cpg2468</name>
         </item>
+
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2469</IRI>
             <name xml:lang="eng">Admonition on the Marks of Serenity</name>
             <name xml:lang="lat">Admonitio de signis quietis</name>
             <name>cpg2469</name>
-            <desc>Set of twenty chapters on the ascetic life, addressed to residents of Jerusalem. 
-                Known in two recensions.</desc>
+            <desc>Set of twenty chapters on the ascetic life, addressed to residents of Jerusalem.
+                Known in three recensions, the first ascribed to John of Lycopolis, the
+            second to Epihpanius, and the third to Macarius of Eygpt. The Syriac version
+            travels under the name of Evagrius.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2469:version:recension-1</IRI>
@@ -1399,20 +1497,25 @@
         
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2475</IRI>
+            <name xml:lang="eng">Definitions and Counsel</name>
             <name xml:lang="eng">Counsel</name>
             <name xml:lang="lat">Paraenesis</name>
+            <name xml:lang="lat">Definitiones et paraenesis</name>
             <name>cpg2475</name>
             <desc>Fifteen chapters focusing on definitions, e.g., fire, silver. In the Syriac
                 version published by Muyldermans in 1952 (pp. 88-89 comments; 130-33 ed.; 160-63,
                 trans.), numbering begins with 27, after Reflections (CPG 2433) and On Perfection
-                (CPG 2476). Although classified as dubia/spuria in the CPG, these may be authentic,
-                given that many Greek fragments survive in the Byzantine definition collections.
-                Manuscripts: BL Add. 17167, BL Add. 17192 (no title), BL Add. 12175 (missing title
-                and first keph.), BL Add. 14578, BL Add. 14621, 7190 Rich. (missing first eight
-                keph.)</desc>
+                (CPG 2476). Although classified as dubia/spuria in early editions of the CPG, these
+                are now considered authentic, given that many Greek fragments survive in the
+                Byzantine definition collections. Manuscripts: BL Add. 17167, BL Add. 17192 (no
+                title), BL Add. 12175 (missing title and first keph.), BL Add. 14578, BL Add. 14621,
+                7190 Rich. (missing first eight keph.). Other kephalaia in the definitions
+                collections may be candidates for inclusion in this work, classified as
+                nocpg03.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2475:version:syr</IRI>
+            <name>Syriac translation of Definitions and Counsel</name>
             <name>Syriac translation of Counsel</name>
             <name>cpg2475-syr</name>
         </item>
@@ -1421,6 +1524,7 @@
             <IRI>tag:evagriusponticus.net,2015:cpg2476</IRI>
             <name xml:lang="eng">Perfection</name>
             <name xml:lang="lat">De perfectione</name>
+            <name xml:lang="lat">De perfectione capitula xvii</name>
             <name>cpg2476</name>
             <desc>Seventeen chapters concerning knowledge and the soul. This material was translated into Armenian as Letter 24, and into Arabic as a supplement to the KG.</desc>
         </item>
@@ -1438,12 +1542,20 @@
         
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2477</IRI>
+            <name xml:lang="eng">Instructions for Imitating Proverbs</name>
             <name xml:lang="eng">Proverbs and Their Interpretation</name>
             <name>Instructions (Prov.)</name>
+            <name xml:lang="lat">Instructiones ad imitationem Prouerbiorum</name>
             <name xml:lang="lat">De proverbiis et eorundem expositionibus</name>
             <name>cpg2477</name>
-            <desc>Gennadius's reference to "sententiae obscurae" may attest to an early Latin
-                translation of this text.</desc>
+            <desc>A collection of forty-five kephalaia written in imitation of the book of the
+                Proverbs (see also CPG 2463, 2464, and 2464a). Géhin suggests that this work was the
+                first of a trilogy, followed by CPG 2464 (Ecclesiastes) then 2463 (Song of Songs).
+                In Arabic, CPG 2477 is not extant, but only 2464a, which Géhin regards as a
+                customized substitute. Eighteen of these chapters (5, 10-16, 18-23, 25, 29, 34-35,
+                preserved in Barb. gr. 515, 60v-61r, formerly classified under the number "nocpg06")
+                are found as extracts, sometimes under the title "Word of Instruction" or as part of
+                the supplemental KG kephalaia.</desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2477:version:syr</IRI>
@@ -1455,29 +1567,38 @@
             <name>Armenian translation of Proverbs and Their Interpretation</name>
             <name>cpg2477-hye</name>
         </item>
+        
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2478</IRI>
             <name xml:lang="eng">Profession of Faith</name>
             <name xml:lang="lat">Professio fidei</name>
             <name>cpg2478</name>
         </item>
+        
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2479</IRI>
-            <name xml:lang="eng">Excerpt</name>
+            <name xml:lang="lat">Excerpta</name>
             <name>cpg2479</name>
+            <desc>A collection of extracts and notes relating to Evagrius's ideas.</desc>
         </item>
+        
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2480</IRI>
             <name xml:lang="eng">Chapters of Counsel and Instructive Sermon</name>
             <name xml:lang="lat">Capitula paraenetica et Sermo paraeneticus</name>
             <name>cpg2480</name>
+            <desc>A collection of texts in Syriac attributed to Evagrius, but drawn from other
+                authors.</desc>
         </item>
+        
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2481.1</IRI>
             <name>frag. syr.</name>
             <name xml:lang="eng">Syriac Fragments</name>
             <name xml:lang="lat">Fragmenta syriaca</name>
             <name>cpg2481.1</name>
+            <desc>Some sayings attributed to Evagrius in the Syriac tradition have not been
+                identified as part of his known works.</desc>
         </item>
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2481.2</IRI>
@@ -1506,6 +1627,15 @@
             <name xml:lang="eng">Georgian Fragments</name>
             <name xml:lang="lat">Fragmenta georgica</name>
             <name>cpg2481.5</name>
+            <desc>Attested uniquely in Georgian is On Vainglory; see No CPG 08. </desc>
+            <desc>Nilus, letter 3.303, Ad juniores monachos instructio (PG 79:532D9-533B3), is also
+                ascribed to Evagrius in Sin. georg. 35 (copied 907), fol. 27r, in the middle of a
+                series of other authentic works credited to Evagrius. Upon the basis of attribution
+                alone, Tkebuchava concludes that the work is by Evagrius, but without analysis of
+                the text itself. Manuscript attribution is an unreliable basis for determining
+                authorship, especially for this work, which is attributed in Greek manuscripts not
+                only to Nilus but also to Basil of Caesarea (On Ascetic Discipline 12, CPG 2890; see
+                also Life of St. Basil the Great by Amphilochius).</desc>
         </item>
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2481.6</IRI>
@@ -1534,6 +1664,7 @@
             <name>Arabic translation of Letter to a Bishop of Antioch Concerning Patience</name>
             <name>cpg2482a-ara</name>
         </item>
+        
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2483</IRI>
             <name>Disc.</name>
@@ -1542,16 +1673,334 @@
             <name xml:lang="eng">199 Chapters of Evagrius's Disciples</name>
             <name xml:lang="lat">Capita cic auctoribus discipulis Evagrii</name>
             <name>cpg2483</name>
-            <desc>This collection, preserved most completely in Athens Benaki gr. 53, was dated
-                by Géhin in his 2007 edition to the early 5th c., and by Bunge in his 2021 study
-                to the mid-fifth century. Bunge sees in the collection a missing link between Evagrius's
-                writings and the Origenism condemned in the sixth century.</desc>
+            <desc>A set of roughly 200 chapters that have passed under the name of
+                the disciples of Evagrius. The largest collection of 198 kephalaia survive in
+                Athens Benaki T A 72 (gr. 53), from the 13th century. Kephalaia 199 through 222
+                derive from different collections, and have overlap with other other parts of
+                Evagrius's writings. Chapters 199 through 207, for example, are identical
+                to Scholia 1 and 2 on Luke. Bunge has argued that the text as a whole represents
+                a missing link between the teachings of Evagrius and the 6th-century condemnations.
+            </desc>
         </item>
         <item affects-element="version">
             <IRI>tag:evagriusponticus.net,2015:cpg2483:version:syr</IRI>
             <name>Syriac translation of Disc.</name>
             <name>cpg2483-syr</name>
         </item>
+        
+        
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:cpg2484.1</IRI>
+            <name xml:lang="eng">Body of the Lord</name>
+            <name xml:lang="eng">Concerning the Harmony in Observation of the Body of the Lord and
+                of Those Partaking of Him. Unattributed.</name>
+            <name xml:lang="grc">Περὶ τῆς κατὰ θεωρίαν ἁρμονίας τοῦ σώματος τοῦ Κυρίου καὶ τῶν
+                μετόχων αὐτοῦ· ἀπεπίγραφον.</name>
+            <name xml:lang="lat">De harmonia inter corpus Domini et participantes corpori eius</name>
+            <name>cpg2484.1</name>
+            <desc>Set of eleven enumerated kephalaia that are thematically bound as a meditation on
+                the head and throat of Christ. Each kephalaion defines the body part theologically,
+                then interpretis the definition to relate to the experience of Christians. The
+                content has strong affiliation with the Kephalaia gnostika and the Imitation of the
+                Song of Songs. The work is attested only in Vat. gr. 504, and is attributed by the
+                editor, Markesinis, to Evagrius.</desc>
+        </item>
+        
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:cpg2484.2</IRI>
+            <name xml:lang="eng">Four Chapters on the Person of Christ</name>
+            <name xml:lang="lat">Capitula iv de persona Christi</name>
+            <name>cpg2484.2</name>
+            <desc>Set of four kephalaia that are thematically bound as a meditation on stages in the
+                life of Christ: birth, swathing, cross, and resurrection. The content has strong
+                affiliation with KG 6.38, 39, 40, and 42. The work is attested in Scorialensis
+                Ψ.III.8 (gr. 463; 13th c.), 253r and Romanus, Angelicus gr. 58 (15th c.), 238r, and
+                is attributed by the editor, Markesinis, to Evagrius.</desc>
+        </item>
+        
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:cpg2484.3</IRI>
+            <name xml:lang="eng">Supplications to the Archangels and Angels, Cherubim and Seraphim</name>
+            <name xml:lang="lat">Supplicationes ad archangelos et angelos, Cherubim et Seraphim</name>
+            <name>cpg2484.3</name>
+        </item>
+        
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:cpg2484.4</IRI>
+            <name>Florilegium</name>
+            <name>cpg2484.4</name>
+            <desc>Short florilegium preserved only in Old Church Slavonic.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2484.4-chu</IRI>
+            <name>Old Church Slavonic translation of Florilegium</name>
+            <name>cpg2484.4-chu</name>
+        </item>
+        
+        
+        
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:cpg6583a</IRI>
+            <name xml:lang="eng">Maxims Useful for Life, part one</name>
+            <name xml:lang="eng">Maxims Useful for Life, Leading a Person away from the Corrupt and
+                Binding Him to the Incorrupt, part one</name>
+            <name xml:lang="lat">Capita paraenetica</name>
+            <name xml:lang="lat">Sententiae vitae utiles</name>
+            <name xml:lang="grc">Κεφάλαια ἢ παραίνεσις</name>
+            <name xml:lang="eng">Paraeneticus</name>
+            <name>cpg6583a</name>
+            <desc>The works assigned CPG numbers 6583a and 6583b were originally a single set of
+                more than two hundred gnomic sayings, exhorting readers to ascetic discipline. The
+                work has been traditionally assigned to Nilus or Hesychius, but recently some
+                scholars (Veder, Miltenova, and Tkebuchava) have credited the work to Evagrius on
+                the basis of Slavonic and Georgian translations. In a forthcoming article I argue
+                that the text has a strong Evagrian influence, but is really by the same author as
+                the Short Commentary on Psalms attributed to Hesychius of Jerusalem. The text is
+                retained in the Guide to Evagrius because because (1) like the Disciples of Evagrius, it
+                attests to the first-generation readers of Evagrius; and (2) transcriptions of the
+                ancient translations of the text are very difficult to find and compare.</desc>
+            <desc>The text has suffered. At some point, an editor or scribe broke the maxims into
+                two halves (in the middle of ch. 114). We have manuscripts that attest to an
+                integral edition, as well as manuscripts that attest only to the first or the second
+                half. Many of these versions travel with other treatises that are ascribed to Nilus,
+                but are now securely identified as being by Evagrius. The PG edition, the most
+                accessible and familiar, draws largely from Orelli's 1819 edition, and is not based
+                upon the best manuscripts. It lacks at least one kephalaion and has suboptimal
+                readings. A new edition is needed. </desc>
+            <desc>Regarding the title: the most common title in Greek manuscripts is γρῶμαι
+                βιωφελεῖς ἀπάγουσαι τῶν φθαρτῶν καὶ κολλῶσαι τοῖς ἀφθάρτοις τὸν ἄνθρωπον, Maxims
+                Useful for Life, Leading a Person away from the Corrupt and Binding Him to the
+                Incorrupt. The CPG assigns to 6583a Capita paraenetica and to 6583b Sententiae
+                abducentes hominem a corruptibilibus. The first CPG title, in my opinion, should be
+                avoided, to prevent confusion with other paraenetic works by Evagrius. The second
+                CPG title is inexact, incomplete, and ill suited for either a short or long title. I
+                therefore adopt the longer Greek title mentioned above, and for a shortened title,
+                prefer "Maxims Useful for Life" (Latin "Sententiae vitae utiles"). </desc>
+            <desc>The PG reference system for the work is problematic. I have provided a single,
+                consecutive numeration system for the entire work, 1-114 for the first half and
+                114-213 for the second. </desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583a:version:syr</IRI>
+            <name>Syriac translation of Maxims Useful for Life, part one</name>
+            <name>cpg6583a-syr</name>
+            <desc>The Maxims Useful for Life were translated into Syriac sometime no later than the
+                seventh century, but under the name of Nilus, and the title "Pearls" (CPG 6068). The
+                one hundred sixty chapters, is a nearly complete translation of CPG 6583a and 6583b,
+                but in a completely different order than what is transmitted in the Greek
+                tradition.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583a:version:chu-hes</IRI>
+            <name>Oldest Hesychian Old Church Slavonic translation of Maxims Useful for Life, part one</name>
+            <name>cpg6583a-chu-hes</name>
+            <desc>Tenth-century translation in the so-called Knjažeski Izbornik (Princely
+                Collection), attested in Izbornik 1076 (one of the oldest extant Slavic 
+                manuscripts), based on a Greek manuscript that attributed the work to
+                Hesychius.  See Miltenova 2011.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583a:version:chu-nil</IRI>
+            <name>Oldest Nilian Old Church Slavonic translation of Maxims Useful for Life, part one</name>
+            <name>cpg6583a-chu-nil</name>
+            <desc>Tenth-century translation based on a Greek manuscript that attributed the work to
+                Nilus. See Miltenova 2011.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583a:version:chu-2</IRI>
+            <name>Medieval Old Church Slavonic translation of Maxims Useful for Life, part one</name>
+            <name>cpg6583a-chu-2</name>
+            <desc>Thirteenth/fourteenth translation, associated with MS Hilander 382. See Miltenova 2011.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583a:version:chu-3</IRI>
+            <name>Old miscellany-based Old Church Slavonic translation of Maxims Useful for Life, part one</name>
+            <name>cpg6583a-chu-3</name>
+            <desc>Translation associated with the Slavic Pčela (the Bee) miscellany. See Miltenova 2011.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583a:version:kat</IRI>
+            <name>Georgian translation of Maxims Useful for Life, part one</name>
+            <name>cpg6583a-kat</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583a:version:hye</IRI>
+            <name>Armenian translation of Maxims Useful for Life, part one</name>
+            <name>cpg6583a-hye</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583a:version:hye2</IRI>
+            <name>Second Armenian translation of Capita paraenetica altera</name>
+            <name>cpg6583a-hye2</name>
+            <desc>Muyldermans (1943) indicates that this translation is more 
+                precise than the other Armenian translation. It also stops halfway through.</desc>
+        </item>
+        
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:cpg6583b</IRI>
+            <name xml:lang="eng">Maxims Useful for Life, part two</name>
+            <name xml:lang="eng">Maxims Useful for Life, Leading a Person away from the Corrupt and
+                Binding Him to the Incorrupt, part two</name>
+            <name xml:lang="eng">Sentences Leading a Man away from the Corrupt</name>
+            <name xml:lang="lat">Sententiae abducentes hominem a corruptibilibus</name>
+            <name>cpg6583b</name>
+            <desc>See CPG 6583a.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583b:version:syr</IRI>
+            <name>Syriac translation of Sententiae abducentes hominem a corruptibilibus</name>
+            <name>cpg6583b-syr</name>
+            <desc>See CPG 6583a, Syriac translation.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583b:version:chu-hes</IRI>
+            <name>Oldest Hesychian Old Church Slavonic translation of Sententiae abducentes hominem a corruptibilibus</name>
+            <name>cpg6583b-chu-hes</name>
+            <desc>See CPG 6583a, Old Church Slavonic translation.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583b:version:chu-nil</IRI>
+            <name>Oldest Nilian Old Church Slavonic translation of Sententiae abducentes hominem a corruptibilibus</name>
+            <name>cpg6583b-chu-nil</name>
+            <desc>See CPG 6583a, Old Church Slavonic translation.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583b:version:chu-2</IRI>
+            <name>Medieval Old Church Slavonic translation of Sententiae abducentes hominem a corruptibilibus</name>
+            <name>cpg6583b-chu-2</name>
+            <desc>See CPG 6583a, Old Church Slavonic translation.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583b:version:chu-3</IRI>
+            <name>Old miscellany-based Old Church Slavonic translation of Sententiae abducentes hominem a corruptibilibus</name>
+            <name>cpg6583b-chu-3</name>
+            <desc>See CPG 6583a, Old Church Slavonic translation.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583b:version:kat</IRI>
+            <name>Georgian translation of Sententiae abducentes hominem a corruptibilibus</name>
+            <name>cpg6583b-kat</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583b:version:hye</IRI>
+            <name>Armenian translation of Sententiae abducentes hominem a corruptibilibus</name>
+            <name>cpg6583b-hye</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg6583b:version:hye2</IRI>
+            <name>Second Armenian translation of Sententiae abducentes hominem a corruptibilibus</name>
+            <name>cpg6583b-hye2</name>
+        </item>
+        
+
+
+
+
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:nocpg01</IRI>
+            <name>Loukios</name>
+            <name xml:lang="eng">Letter of Loukios</name>
+            <name>nocpg01</name>
+            <desc>Letter from a monk named Loukios to Evagrius, asking for a treatise on how to deal
+                with demonic temptation. The work is included in this checklist of Evagrius's
+                writings because of its importance for contextualizing the Antirrhetikos, which
+                Evagrius sent to him with a prefatory letter (letter 4), and because it has no CPG
+                number. The letter survives only in Arabic translation.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:nocpg01:version:ara</IRI>
+            <name>Arabic translation of Loukios</name>
+            <name>nocpg01-ara</name>
+        </item>
+        
+        <!-- No CPG 02 retired; now CPG 2432a3b. -->
+        
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:nocpg03</IRI>
+            <name>Def</name>
+            <name>Def.</name>
+            <name xml:lang="eng">Definitions</name>
+            <name>nocpg03</name>
+            <desc>Twelve brief chapters culled from Doctrina Patrum §34. See Casiday, Evagrius
+                Ponticus 183–84. These chapters are a portion of a larger set of definitions that
+                can be found in the Definitions and Descriptions (Furrer-Pilliod ed. 2000), for
+                which we have no edition. See Kalvesmaki (forthcoming in Studia Patristica) for a
+                general description and checklist of chapters. For another collection of
+                definitions, see CPG 2475. In the future the classification No CPG 03 may be merged
+                into an expanded definition of CPG 2475. </desc>
+        </item>
+        
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:nocpg04</IRI>
+            <name>Exc.</name>
+            <name>Exc</name>
+            <name xml:lang="eng">Excerpts</name>
+            <name>nocpg04</name>
+            <desc>Paris BN 2748, ff. 153–165v, published in 1932 by Muyldermans. Of the 69 chapters,
+                53 are drawn from known works (Casiday, Evagrius Ponticus, 172–73). The category
+                nocpg04 is devoted to the sixteen kephalaia that are not found in any other work
+                (nos. 8, 9, 12, 26, 31, 32, 38-41, 48, 50, 65, 67-69). The original works from which
+                these kephalaia were drawn are unknown.</desc>
+        </item>
+        
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:nocpg05</IRI>
+            <name>Sch. Ac.</name>
+            <name xml:lang="eng">Scholia on Acts</name>
+            <name xml:lang="lat">Scholia in Acta apostolorum</name>
+            <name>nocpg05</name>
+            <desc>Fragment preserved on Acts 10:11-12; edited in Cramer’s Catenæ græcorum patrum in
+                novum testamentum, 3:177</desc>
+        </item>
+        
+        <!-- No CPG 06 retired; now CPG 2477. -->
+        <!-- No CPG 07 retired; now CPG 2432a3a. -->
+
+        <item>
+            <IRI>tag:evagriusponticus.net,2015:nocpg08</IRI>
+            <name xml:lang="eng">On Vainglory</name>
+            <name xml:lang="lat">De vana gloria</name>
+            <name>nocpg08</name>
+            <desc>Brief admonition (about 500 words) to humility, and combatting spiritual pride.
+                Tkebuchava argues that the work, which appears in three Georgian manuscripts,
+                frequently in company with other works by Evagrius, is authentic. It is credited to
+                Evagrius by Sin. georg. 35 (dated 907). A Greek original has not been identified.
+                This work is not assigned to 2481.5 because in the future a parallel to the work may
+                be found in another language tradition, and because the rules for assigning subwork
+                numbers for CPG 2481.5 are unclear.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:nocpg08:version:kat</IRI>
+            <name>Georgian translation of On Vainglory</name>
+            <name>nocpg08-kat</name>
+        </item>
+        
+        <!-- I doubt this is really by Evagrius, but maybe. Placeholder description at 2481.5. -->
+        <!--<item>
+            <IRI>tag:evagriusponticus.net,2015:nocpg11</IRI>
+            <name xml:lang="eng">Instruction to Younger Monks</name>
+            <name xml:lang="lat">Ad juniores monachos instructio</name>
+            <name>nocpg11</name>
+            <desc>Letter 3.303 of Nilus of Ancyra (PG 79:532D9-533B3), a brief admonition to younger
+                monks concerning proper discipline, is preserved in Georgian translation in Sin.
+                georg. 35 (copied 907), where it is credited to Evagrius, and where it appears along
+                with other fragments of Evagrius's writings in Georgian translation. Tkebuchava
+                regards the work as authentic.</desc>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:nocpg11:version:kat</IRI>
+            <name>Georgian translation of Instruction to Younger Monks</name>
+            <name>nocpg11-kat</name>
+        </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:nocpg11:version:hye</IRI>
+            <name>Armenian translation of Instruction to Younger Monks</name>
+            <name>nocpg11-hye</name>
+        </item>-->
+        
+        
+        
+        
         <!-- SECONDARY WORKS -->
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2432-notes,S1-fra-Guillaumont</IRI>
@@ -1565,5 +2014,7 @@
             <name>Notes to the Kephalaia gnostika Syriac S2 translation</name>
             <name>cpg2432-notes,S2-fra-Guillaumont</name>
         </item>
+
+
     </body>
 </TAN-voc>
