@@ -34,6 +34,7 @@
       </vocabulary-key>
       <file-resp who="kalvesmaki"/>
       <resp roles="editor" who="kalvesmaki"/>
+      <change when="2026-07-25" who="kalvesmaki">Corrected reference typo from 165 to 166</change>
       <change when="2025-11-06" who="kalvesmaki">Started file</change>
       <to-do> </to-do>
    </head>
@@ -122,7 +123,7 @@
          <div type="ch" n="165">
             <p n="91">Не обиди милостꙑнѧ и любъве· та бо благааго бога съ небесе съведе⁘</p>
          </div>
-         <div type="ch" n="165">
+         <div type="ch" n="166">
             <p n="92">Не прѣꙁьри чистотьнꙑихъ съсѫдъ· творьца бо въплъщена чловѣкомъ покаꙁа⁘</p>
          </div>
          

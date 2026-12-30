@@ -166,7 +166,7 @@
          verb="written-in" in-lang="ara"/>
       <claim subject="cpg2430-syr-S1 cpg2430-syr-S2 cpg2430-syr-S3 cpg2432a3b-syr cpg2431-syr-S1 
          cpg2431-syr-S2 cpg2431-syr-S3 cpg2432-syr-S1 cpg2432-syr-S2 cpg2433-syr cpg2434-syr 
-         cpg2435-syr cpg2436-syr cpg2437-syr cpg2438-syr cpg2439-syr cpg2440-syr cpg2441-syr 
+         cpg2435-syr cpg2436-syr cpg2437-syr cpg2438-syr cpg2439-syr cpg2440-syr cpg2441-syr cpg2442-syr
          cpg2443-syr cpg2444-syr cpg2445-syr cpg2447-syr cpg2448-syr cpg2449-syr cpg2450-syr 
          cpg2451-syr cpg2452-syr cpg2453-syr cpg2454-syr cpg2457-syr cpg2459-syr cpg2460-syr 
          cpg2469-syr cpg2470-syr cpg2475-syr cpg2477-syr cpg2483-syr cpg6583a-syr cpg6583b-syr 
@@ -330,7 +330,7 @@
          cpg2432-syr-s1 cpg2432-syr-s2 cpg2432-hye cpg2432-ara cpg2433-syr cpg2433-hye cpg2434-syr cpg2434-hye 
          cpg2434-kat cpg2434-sog cpg2435-lat cpg2435-syr cpg2435-hye cpg2435-cop cpg2435-gez 
          cpg2435-kat cpg2436-lat cpg2436-syr cpg2436-hye cpg2437-syr cpg2437-hye cpg2438-syr 
-         cpg2439-syr cpg2440-syr cpg2441-syr cpg2441-hye cpg2443-syr cpg2443-hye cpg2444-syr cpg2444-hye cpg2445-syr cpg2445-hye  
+         cpg2439-syr cpg2440-syr cpg2441-syr cpg2441-hye cpg2442-syr cpg2443-syr cpg2443-hye cpg2444-syr cpg2444-hye cpg2445-syr cpg2445-hye  
          cpg2447-syr cpg2447-hye cpg2447-gez cpg2447-kat cpg2447-ara cpg2448-syr 
          cpg2448-kat cpg2449-lat cpg2449-syr cpg2449-hye cpg2449-ara cpg2450-syr cpg2451-lat 
          cpg2451-syr cpg2451-hye cpg2451-ara cpg2451-cop cpg2451-gez cpg2451-kat cpg2451-orv 
@@ -384,6 +384,7 @@
       <claim subject="cpg2439-syr" verb="translates" object="cpg2439"/>
       <claim subject="cpg2440-syr" verb="translates" object="cpg2440"/>
       <claim subject="cpg2441-syr cpg2441-hye" verb="translates" object="cpg2441"/>
+      <claim subject="cpg2442-syr" verb="translates" object="cpg2442"/>
       <claim subject="cpg2443-syr cpg2443-hye" verb="translates" object="cpg2443"/>
       <claim subject="cpg2444-syr cpg2444-hye" verb="translates" object="cpg2444"/>
       <claim subject="cpg2445-syr cpg2445-hye" verb="translates" object="cpg2445"/>
@@ -883,6 +884,8 @@
       <claim subject="evagrius_nieścior_1998" verb="translates" object="cpg2442" in-lang="pol"/>
       <claim subject="kocijančič_and_širca_2015" verb="translates" object="cpg2442" in-lang="slv"/>
       <claim subject="evagrius_nešić_2024" verb="translates" object="cpg2442" in-lang="srp"/>
+      <claim subject="muyldermans_1952" verb="edits" object="cpg2442-syr"/>
+      <claim subject="muyldermans_1952" verb="translates" object="cpg2442-syr" in-lang="fra"/>
       
       <!-- cpg2443 -->
       <claim subject="elter_1892 Neander_1559 grynaeus_1569 schöning_1608 schöning_1679 
@@ -1074,7 +1077,7 @@
          in-lang="fra"/>
       <claim subject="evagrius_coco_2010 evagrius_moscatelli_1996" verb="translates"
          object="cpg2451" in-lang="ita"/>
-      <claim subject="suarez_1673 migne_1857" verb="translates" object="cpg2451" in-lang="lat"/>
+      <claim subject="zini_1574 suarez_1673 migne_1857" verb="translates" object="cpg2451" in-lang="lat"/>
       <claim subject="evagrius_wagenaar_1987" verb="translates" object="cpg2451" in-lang="nld"/>
       <claim subject="evagrius_nieścior_1998" verb="translates" object="cpg2451" in-lang="pol"/>
       <claim subject="kocijančič_and_širca_2015" verb="translates" object="cpg2451" in-lang="slv"/>
@@ -1111,7 +1114,7 @@
          subject="géhin_2017 vittis_1997 philokalia_1995 evagrius_jourdan_gueyer_goudet_1992 philokalia_1987 philokalia_1982 hausherr_1960 hausherr_1959b philokalia_1953 muyldermans_1952 Hausherr_1934 evagrius_1925"
          verb="translates" object="cpg2452" in-lang="fra"/>
       <claim subject="evagrius_messana_1994" verb="translates" object="cpg2452" in-lang="ita"/>
-      <claim subject="suarez_1673 migne_1857" verb="translates" object="cpg2452" in-lang="lat"/>
+      <claim subject="zini_1574 suarez_1673 migne_1857" verb="translates" object="cpg2452" in-lang="lat"/>
       <claim subject="evagrius_wagenaar_1987 evagrius_1965" verb="translates" object="cpg2452"
          in-lang="nld"/>
       <claim subject="evagrius_nieścior_1998" verb="translates" object="cpg2452" in-lang="pol"/>
@@ -1359,7 +1362,7 @@
       <!-- cpg6583a -->
       <claim subject="Neander_1559 grynaeus_1569 schöning_1608 schöning_1679 
          orelli_1819 duc_1624" verb="edits" object="cpg6583a"/>
-      <claim subject="Neander_1559 grynaeus_1569 schöning_1608 schöning_1679 
+      <claim subject="Neander_1559 grynaeus_1569 zini_1574 schöning_1608 schöning_1679 
          orelli_1819 duc_1624" verb="translates" object="cpg6583a" in-lang="lat"/>
       <claim verb="edits" object="cpg6583a">
          <subject scriptum="migne_1857">

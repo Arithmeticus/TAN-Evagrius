@@ -64,7 +64,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="1">
             <div type="v" n="2">
-               <div type="pt" n="1">γνῶναι σοφίαν καὶ παιδείαν</div>
+               <div type="part" n="1">γνῶναι σοφίαν καὶ παιδείαν</div>
             </div>
          </div>
       </div>
@@ -72,7 +72,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="1">
             <div type="v" n="3">
-               <div type="pt" n="3">καὶ κρίμα κατευθύνειν</div>
+               <div type="part" n="3">καὶ κρίμα κατευθύνειν</div>
             </div>
          </div>
       </div>
@@ -80,7 +80,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="1">
             <div type="v" n="7">
-               <div type="pt" n="3">εὐσέβεια δὲ εἰς θεὸν ἀρχὴ αἰσθήσεως</div>
+               <div type="part" n="3">εὐσέβεια δὲ εἰς θεὸν ἀρχὴ αἰσθήσεως</div>
             </div>
          </div>
       </div>
@@ -88,7 +88,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="1">
             <div type="v" n="7">
-               <div type="pt" n="4">σοφίαν δὲ καὶ παιδείαν ἀσεβεῖς ἐξουθενήσουσιν</div>
+               <div type="part" n="4">σοφίαν δὲ καὶ παιδείαν ἀσεβεῖς ἐξουθενήσουσιν</div>
             </div>
          </div>
       </div>
@@ -109,7 +109,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="1">
             <div type="v" n="14">
-               <div type="pt" n="1-2">τὸν δὲ σὸν κλῆρον βάλε ἐν ἡμῖν· κοινὸν δὲ βαλλάντιον κτησώμεθα πάντες</div>
+               <div type="part" n="1-2">τὸν δὲ σὸν κλῆρον βάλε ἐν ἡμῖν· κοινὸν δὲ βαλλάντιον κτησώμεθα πάντες</div>
             </div>
          </div>
       </div>
@@ -136,7 +136,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="1">
             <div type="v" n="27">
-               <div type="pt" n="1-3">καὶ ὡς ἂν ἀφίκηται ὑμῖν ἄφνω θόρυβος, ἡ δὲ καταστροφὴ ὁμοίως καταιγίδι παρῇ ἢ ὅταν ἔρχηται ὑμῖν θλῖψις καὶ πολιορκία</div>
+               <div type="part" n="1-3">καὶ ὡς ἂν ἀφίκηται ὑμῖν ἄφνω θόρυβος, ἡ δὲ καταστροφὴ ὁμοίως καταιγίδι παρῇ ἢ ὅταν ἔρχηται ὑμῖν θλῖψις καὶ πολιορκία</div>
             </div>
          </div>
       </div>
@@ -144,7 +144,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="1">
             <div type="v" n="30">
-               <div type="pt" n="1">οὐδὲ ἤθελον ἐμαῖς προσέχειν βουλαῖς</div>
+               <div type="part" n="1">οὐδὲ ἤθελον ἐμαῖς προσέχειν βουλαῖς</div>
             </div>
          </div>
       </div>
@@ -152,7 +152,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="1">
             <div type="v" n="32">
-               <div type="pt" n="1">ἀνθ' ὧν γὰρ ἠδίκουν νηπίους, φονευθήσονται</div>
+               <div type="part" n="1">ἀνθ' ὧν γὰρ ἠδίκουν νηπίους, φονευθήσονται</div>
             </div>
          </div>
       </div>
@@ -167,7 +167,7 @@
          <div type="chapter" n="2">
             <div type="v" n="1">υἱέ, ἐὰν δεξάμενος ῥῆσιν ἐμῆς ἐντολῆς κρύψῃς παρὰ σεαυτῷ,</div>
             <div type="v" n="2">
-               <div type="pt" n="1">ὑπακούσεται σοφίας τὸ οὖς σου</div>
+               <div type="part" n="1">ὑπακούσεται σοφίας τὸ οὖς σου</div>
             </div>
          </div>
       </div>
@@ -175,7 +175,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="2">
             <div type="v" n="3">
-               <div type="pt" n="1-2">ἐὰν γὰρ τὴν σοφίαν ἐπικαλέσῃ καὶ τῇ συνέσει δῷς φωνήν σου</div>
+               <div type="part" n="1-2">ἐὰν γὰρ τὴν σοφίαν ἐπικαλέσῃ καὶ τῇ συνέσει δῷς φωνήν σου</div>
             </div>
          </div>
       </div>
@@ -214,7 +214,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="2">
             <div type="v" n="21">
-               <div type="pt" n="1-2">χρηστοὶ ἔσονται οἰκήτορες γῆς· ἄκακοι δὲ ὑπολειφθήσονται ἐν αὐτῇ</div>
+               <div type="part" n="1-2">χρηστοὶ ἔσονται οἰκήτορες γῆς· ἄκακοι δὲ ὑπολειφθήσονται ἐν αὐτῇ</div>
             </div>
          </div>
       </div>
@@ -240,7 +240,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="3">
             <div type="v" n="15">
-               <div type="pt" n="1-2">τιμιωτέρα δέ ἐστιν λίθων πολυτελῶν· οὐκ ἀντιτάσσεται αὐτῇ οὐδὲν πονηρόν</div>
+               <div type="part" n="1-2">τιμιωτέρα δέ ἐστιν λίθων πολυτελῶν· οὐκ ἀντιτάσσεται αὐτῇ οὐδὲν πονηρόν</div>
             </div>
          </div>
       </div>
@@ -248,7 +248,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="3">
             <div type="v" n="15">
-               <div type="pt" n="3">εὔγνωστός ἐστι πᾶσιν τοῖς ἐγγίζουσιν αὐτῇ</div>
+               <div type="part" n="3">εὔγνωστός ἐστι πᾶσιν τοῖς ἐγγίζουσιν αὐτῇ</div>
             </div>
          </div>
       </div>
@@ -256,7 +256,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="3">
             <div type="v" n="18">
-               <div type="pt" n="1">ξύλον ζωῆς ἐστι πᾶσι τοῖς ἀντεχομένοις αὐτῆς</div>
+               <div type="part" n="1">ξύλον ζωῆς ἐστι πᾶσι τοῖς ἀντεχομένοις αὐτῆς</div>
             </div>
          </div>
       </div>
@@ -314,7 +314,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="4">
             <div type="v" n="2">
-               <div type="pt" n="1">δῶρον γὰρ ἀγαθὸν δωροῦμαι ὑμῖν</div>
+               <div type="part" n="1">δῶρον γὰρ ἀγαθὸν δωροῦμαι ὑμῖν</div>
             </div>
          </div>
       </div>
@@ -322,7 +322,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="4">
             <div type="v" n="2">
-               <div type="pt" n="2">τὸν ἐμὸν νόμον μὴ ἐγκαταλίπητε</div>
+               <div type="part" n="2">τὸν ἐμὸν νόμον μὴ ἐγκαταλίπητε</div>
             </div>
          </div>
       </div>
@@ -330,7 +330,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="4">
             <div type="v" n="8">
-               <div type="pt" n="1">περιχαράκωσον αὐτήν, καὶ ὑψώσει σε</div>
+               <div type="part" n="1">περιχαράκωσον αὐτήν, καὶ ὑψώσει σε</div>
             </div>
          </div>
       </div>
@@ -411,7 +411,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="5">
             <div type="v" n="5">
-               <div type="pt" n="1-2">τῆς γὰρ ἀφροσύνης οἱ πόδες κατάγουσιν τοὺς χρωμένους αὐτῇ μετὰ θανάτου εἰς τὸν ᾅδην</div>
+               <div type="part" n="1-2">τῆς γὰρ ἀφροσύνης οἱ πόδες κατάγουσιν τοὺς χρωμένους αὐτῇ μετὰ θανάτου εἰς τὸν ᾅδην</div>
             </div>
          </div>
       </div>
@@ -438,7 +438,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="5">
             <div type="v" n="11">
-               <div type="pt" n="2">ἡνίκα ἂν κατατριβῶσιν σάρκες σώματός σου</div>
+               <div type="part" n="2">ἡνίκα ἂν κατατριβῶσιν σάρκες σώματός σου</div>
             </div>
          </div>
       </div>
@@ -492,7 +492,7 @@
             <div type="v" n="6">ἴθι πρὸς τὸν μύρμηκα, ὦ ὀκνηρέ, καὶ ζήλωσον ἰδὼν τὰς ὁδοὺς αὐτοῦ καὶ γενοῦ ἐκείνου σοφώτερος·</div>
             <div type="v" n="7">ἐκείνῳ γὰρ γεωργίου μὴ ὑπάρχοντος μηδὲ τὸν ἀναγκάζοντα ἔχων μηδὲ ὑπὸ δεσπότην ὤν,</div>
             <div type="v" n="8">
-               <div type="pt" n="1">ἑτοιμάζεται θέρους τὴν τροφήν</div>
+               <div type="part" n="1">ἑτοιμάζεται θέρους τὴν τροφήν</div>
             </div>
          </div>
       </div>
@@ -500,10 +500,10 @@
       <div type="book" n="Prov">
          <div type="chapter" n="6">
             <div type="v" n="8α">
-               <div type="pt" n="1">ἢ πορεύθητι πρὸς τὴν μέλισσαν ...</div>
+               <div type="part" n="1">ἢ πορεύθητι πρὸς τὴν μέλισσαν ...</div>
             </div>
             <div type="v" n="8β">
-               <div type="pt" n="1">ἧς τοὺς πόνους βασιλεῖς καὶ ἰδιῶται πρὸς ὑγείαν προσφέρονται</div>
+               <div type="part" n="1">ἧς τοὺς πόνους βασιλεῖς καὶ ἰδιῶται πρὸς ὑγείαν προσφέρονται</div>
             </div>
          </div>
       </div>
@@ -543,7 +543,7 @@
          <div type="chapter" n="6">
             <div type="v" n="20">φύλασσε, υἱέ, νόμους πατρός σου καὶ μὴ ἀπώσῃ θεσμοὺς μητρός σου ...</div>
             <div type="v" n="22">
-               <div type="pt" n="1">ἡνίκα ἂν περιπατῇς, ἐπάγου αὐτήν, καὶ μετὰ σοῦ ἔστω</div>
+               <div type="part" n="1">ἡνίκα ἂν περιπατῇς, ἐπάγου αὐτήν, καὶ μετὰ σοῦ ἔστω</div>
             </div>
          </div>
       </div>
@@ -557,7 +557,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="6">
             <div type="v" n="26">
-               <div type="pt" n="1">τιμὴ γὰρ πόρνης ὅση καὶ ἑνὸς ἄρτου</div>
+               <div type="part" n="1">τιμὴ γὰρ πόρνης ὅση καὶ ἑνὸς ἄρτου</div>
             </div>
          </div>
       </div>
@@ -627,7 +627,7 @@
          <div type="chapter" n="7">
             <div type="v" n="12">χρόνον γάρ τινα ἔξω ῥέμβεται, χρόνον δὲ ἐν πλατείαις, παρὰ πᾶσαν γωνίαν ἐνεδρεύει,</div>
             <div type="v" n="13">
-               <div type="pt" n="1">εἶτα ἐπιλαβομένη ἐφίλησεν αὐτόν</div>
+               <div type="part" n="1">εἶτα ἐπιλαβομένη ἐφίλησεν αὐτόν</div>
             </div>
          </div>
       </div>
@@ -651,7 +651,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="7">
             <div type="v" n="22">
-               <div type="pt" n="1">ὁ δὲ ἐπηκολούθησεν αὐτῇ κεπφωθείς</div>
+               <div type="part" n="1">ὁ δὲ ἐπηκολούθησεν αὐτῇ κεπφωθείς</div>
             </div>
          </div>
       </div>
@@ -683,10 +683,10 @@
       <div type="book" n="Prov">
          <div type="chapter" n="8">
             <div type="v" n="10">
-               <div type="pt" n="1-2">λάβετε παιδείαν καὶ μὴ ἀργύριον καὶ γνῶσιν ὑπὲρ χρυσίον δεδοκιμασμένον ...</div>
+               <div type="part" n="1-2">λάβετε παιδείαν καὶ μὴ ἀργύριον καὶ γνῶσιν ὑπὲρ χρυσίον δεδοκιμασμένον ...</div>
             </div>
             <div type="v" n="11">
-               <div type="pt" n="1">κρείσσων γὰρ σοφία λίθων πολυτελῶν</div>
+               <div type="part" n="1">κρείσσων γὰρ σοφία λίθων πολυτελῶν</div>
             </div>
          </div>
       </div>
@@ -694,7 +694,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="8">
             <div type="v" n="13">
-               <div type="pt" n="1-2">φόβος κυρίου μισεῖ ἀδικίαν, ὕβριν τε καὶ ὑπερηφανίαν καὶ ὁδοὺς πονηρῶν</div>
+               <div type="part" n="1-2">φόβος κυρίου μισεῖ ἀδικίαν, ὕβριν τε καὶ ὑπερηφανίαν καὶ ὁδοὺς πονηρῶν</div>
             </div>
          </div>
       </div>
@@ -702,7 +702,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="9">
             <div type="v" n="2">
-               <div type="pt" n="1-2">ἔσφαξεν τὰ ἑαυτῆς θύματα, ἐκέρασεν εἰς κρατῆρα τὸν ἑαυτῆς οἶνον</div>
+               <div type="part" n="1-2">ἔσφαξεν τὰ ἑαυτῆς θύματα, ἐκέρασεν εἰς κρατῆρα τὸν ἑαυτῆς οἶνον</div>
             </div>
          </div>
       </div>
@@ -711,7 +711,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="9">
             <div type="v" n="3">
-               <div type="pt" n="1">ἀπέστειλεν τοὺς ἑαυτῆς δούλους</div>
+               <div type="part" n="1">ἀπέστειλεν τοὺς ἑαυτῆς δούλους</div>
             </div>
          </div>
       </div>
@@ -719,7 +719,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="9">
             <div type="v" n="3">
-               <div type="pt" n="2">συγκαλοῦσα μετὰ ὑψηλοῦ κηρύγματος ἐπὶ κρατῆρα λέγουσα</div>
+               <div type="part" n="2">συγκαλοῦσα μετὰ ὑψηλοῦ κηρύγματος ἐπὶ κρατῆρα λέγουσα</div>
             </div>
          </div>
       </div>
@@ -733,7 +733,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="9">
             <div type="v" n="8">
-               <div type="pt" n="1">μὴ ἔλεγχε κακούς, ἵνα μὴ μισῶσίν σε</div>
+               <div type="part" n="1">μὴ ἔλεγχε κακούς, ἵνα μὴ μισῶσίν σε</div>
             </div>
          </div>
       </div>
@@ -759,7 +759,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="9">
             <div type="v" n="12ξ">
-               <div type="pt" n="3">συνάγει δὲ χερσὶν ἀκαρπίαν</div>
+               <div type="part" n="3">συνάγει δὲ χερσὶν ἀκαρπίαν</div>
             </div>
          </div>
       </div>
@@ -815,7 +815,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="10">
             <div type="v" n="24">
-               <div type="pt" n="2">ἐπιθυμία δὲ δικαίου δεκτή «</div>
+               <div type="part" n="2">ἐπιθυμία δὲ δικαίου δεκτή «</div>
             </div>
          </div>
       </div>
@@ -973,7 +973,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="16">
             <div type="v" n="17">
-               <div type="pt" n="3-4">ὁ δεχόμενος παιδείαν ἐν ἀγαθοῖς ἔσται· ὁ δὲ φυλάσσων ἐλέγχους σοφισθήσεται</div>
+               <div type="part" n="3-4">ὁ δεχόμενος παιδείαν ἐν ἀγαθοῖς ἔσται· ὁ δὲ φυλάσσων ἐλέγχους σοφισθήσεται</div>
             </div>
          </div>
       </div>
@@ -1071,7 +1071,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="17">
             <div type="v" n="17">
-               <div type="pt" n="1-2">εἰς πάντα καιρὸν φίλος ὑπαρχέτω σοι· ἀδελφοὶ δὲ ἐν ἀνάγκαις χρήσιμοι ἔστωσαν</div>
+               <div type="part" n="1-2">εἰς πάντα καιρὸν φίλος ὑπαρχέτω σοι· ἀδελφοὶ δὲ ἐν ἀνάγκαις χρήσιμοι ἔστωσαν</div>
             </div>
          </div>
       </div>
@@ -1079,7 +1079,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="17">
             <div type="v" n="17">
-               <div type="pt" n="3">τούτου γὰρ χάριν γεννῶνται «</div>
+               <div type="part" n="3">τούτου γὰρ χάριν γεννῶνται «</div>
             </div>
          </div>
       </div>
@@ -1087,7 +1087,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="17">
             <div type="v" n="20">
-               <div type="pt" n="2">ἀνὴρ εὐμετάβολος γλώσσῃ ἐμπεσεῖται εἰς κακά</div>
+               <div type="part" n="2">ἀνὴρ εὐμετάβολος γλώσσῃ ἐμπεσεῖται εἰς κακά</div>
             </div>
          </div>
       </div>
@@ -1161,7 +1161,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="18">
             <div type="v" n="8">
-               <div type="pt" n="1">ὀκνηροὺς καταβάλλει φόβος</div>
+               <div type="part" n="1">ὀκνηροὺς καταβάλλει φόβος</div>
             </div>
          </div>
       </div>
@@ -1169,7 +1169,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="18">
             <div type="v" n="8">
-               <div type="pt" n="2">ψυχαὶ δὲ ἀνδρογύνων πεινάσουσιν</div>
+               <div type="part" n="2">ψυχαὶ δὲ ἀνδρογύνων πεινάσουσιν</div>
             </div>
          </div>
       </div>
@@ -1225,10 +1225,10 @@
       <div type="book" n="Prov">
          <div type="chapter" n="18">
             <div type="v" n="22">
-               <div type="pt" n="1">ὃς εὗρεν γυναῖκα ἀγαθήν, εὗρεν χάριτας ...</div>
+               <div type="part" n="1">ὃς εὗρεν γυναῖκα ἀγαθήν, εὗρεν χάριτας ...</div>
             </div>
             <div type="v" n="22α">
-               <div type="pt" n="2">ὁ δὲ κατέχων μοιχαλίδα ἄφρων καὶ ἀσεβής «</div>
+               <div type="part" n="2">ὁ δὲ κατέχων μοιχαλίδα ἄφρων καὶ ἀσεβής «</div>
             </div>
          </div>
       </div>
@@ -1249,7 +1249,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="19">
             <div type="v" n="7">
-               <div type="pt" n="3-4">ἔννοια ἀγαθὴ τοῖς εἰδόσιν αὐτὴν ἐγγιεῖ· ἀνὴρ δὲ φρόνιμος εὑρήσει αὐτήν</div>
+               <div type="part" n="3-4">ἔννοια ἀγαθὴ τοῖς εἰδόσιν αὐτὴν ἐγγιεῖ· ἀνὴρ δὲ φρόνιμος εὑρήσει αὐτήν</div>
             </div>
          </div>
       </div>
@@ -1257,7 +1257,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="19">
             <div type="v" n="7">
-               <div type="pt" n="5-6">ὁ πολλὰ κακοποιῶν τελεσιουργεῖ κακίαν· ὃς δὲ ἐρεθίζει λόγους οὐ σωθήσεται</div>
+               <div type="part" n="5-6">ὁ πολλὰ κακοποιῶν τελεσιουργεῖ κακίαν· ὃς δὲ ἐρεθίζει λόγους οὐ σωθήσεται</div>
             </div>
          </div>
       </div>
@@ -1265,7 +1265,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="19">
             <div type="v" n="10">
-               <div type="pt" n="1">οὐ συμφέρει ἄφρονι τρυφή</div>
+               <div type="part" n="1">οὐ συμφέρει ἄφρονι τρυφή</div>
             </div>
          </div>
       </div>
@@ -1285,7 +1285,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="19">
             <div type="v" n="13">
-               <div type="pt" n="2">οὐχ ἁγναὶ εὐχαὶ ἀπὸ μισθώματος ἑταίρας</div>
+               <div type="part" n="2">οὐχ ἁγναὶ εὐχαὶ ἀπὸ μισθώματος ἑταίρας</div>
             </div>
          </div>
       </div>
@@ -1347,7 +1347,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="20">
             <div type="v" n="1">
-               <div type="pt" n="1">ἀκόλαστον οἶνος καὶ ὑβριστικὸν μέθη</div>
+               <div type="part" n="1">ἀκόλαστον οἶνος καὶ ὑβριστικὸν μέθη</div>
             </div>
          </div>
       </div>
@@ -1555,7 +1555,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="22">
             <div type="v" n="11">
-               <div type="pt" n="3">χείλεσι ποιμαίνει βασιλεύς·</div>
+               <div type="part" n="3">χείλεσι ποιμαίνει βασιλεύς·</div>
             </div>
             <div type="v" n="12">οἱ δὲ ὀφθαλμοὶ κυρίου διατηρήσουσιν αἴσθησιν· φαυλίζει δὲ λόγους παράνομος</div>
          </div>
@@ -1671,7 +1671,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="23">
             <div type="v" n="31">
-               <div type="pt" n="1-2">μὴ μεθύσκεσθε οἴνῳ, ἀλλὰ ὁμιλεῖτε ἀνθρώποις δικαίοις καὶ ὁμιλεῖτε ἐν περιπάτοις</div>
+               <div type="part" n="1-2">μὴ μεθύσκεσθε οἴνῳ, ἀλλὰ ὁμιλεῖτε ἀνθρώποις δικαίοις καὶ ὁμιλεῖτε ἐν περιπάτοις</div>
             </div>
          </div>
       </div>
@@ -1679,7 +1679,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="23">
             <div type="v" n="31">
-               <div type="pt" n="3">ἐὰν γὰρ εἰς τὰς φιάλας καὶ τὰ ποτήρια δῷς τοὺς ὀφθαλμούς σου</div>
+               <div type="part" n="3">ἐὰν γὰρ εἰς τὰς φιάλας καὶ τὰ ποτήρια δῷς τοὺς ὀφθαλμούς σου</div>
             </div>
          </div>
       </div>
@@ -1687,7 +1687,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="23">
             <div type="v" n="31">
-               <div type="pt" n="4">ὕστερον περιπατήσεις γυμνότερος ὑπέρου</div>
+               <div type="part" n="4">ὕστερον περιπατήσεις γυμνότερος ὑπέρου</div>
             </div>
          </div>
       </div>
@@ -1707,7 +1707,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="23">
             <div type="v" n="35">
-               <div type="pt" n="3">πότε ὄρθρος ἔσται, ἵνα ἐλθὼν ζητήσω μεθ' ὧν συνελεύσομαι;</div>
+               <div type="part" n="3">πότε ὄρθρος ἔσται, ἵνα ἐλθὼν ζητήσω μεθ' ὧν συνελεύσομαι;</div>
             </div>
          </div>
       </div>
@@ -1721,7 +1721,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="24">
             <div type="v" n="7">
-               <div type="pt" n="1">σοφία καὶ ἔννοια ἀγαθὴ ἐν πύλαις σοφῶν</div>
+               <div type="part" n="1">σοφία καὶ ἔννοια ἀγαθὴ ἐν πύλαις σοφῶν</div>
             </div>
          </div>
       </div>
@@ -1729,7 +1729,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="24">
             <div type="v" n="9">
-               <div type="pt" n="2">ἀκαθαρσία ἀνδρὶ λοιμῷ ἐμμολυνθήσεται</div>
+               <div type="part" n="2">ἀκαθαρσία ἀνδρὶ λοιμῷ ἐμμολυνθήσεται</div>
             </div>
             <div type="v" n="10">ἐν ἡμέρᾳ κακῇ καὶ ἐν ἡμέρᾳ θλίψεως, ἕως ἂν ἐκλίπῃ</div>
          </div>
@@ -1793,7 +1793,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="24">
             <div type="v" n="22ε">
-               <div type="pt" n="1-2">καὶ ὀστᾶ ἀνθρώπων κατατρώγει καὶ συγκαίει ὥσπερ φλόξ «</div>
+               <div type="part" n="1-2">καὶ ὀστᾶ ἀνθρώπων κατατρώγει καὶ συγκαίει ὥσπερ φλόξ «</div>
             </div>
          </div>
       </div>
@@ -1801,7 +1801,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="24">
             <div type="v" n="22ε">
-               <div type="pt" n="3">ὥστε ἄβρωτα εἶναι νεοσσοῖς ἀετῶν</div>
+               <div type="part" n="3">ὥστε ἄβρωτα εἶναι νεοσσοῖς ἀετῶν</div>
             </div>
          </div>
       </div>
@@ -1815,7 +1815,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="30">
             <div type="v" n="4">
-               <div type="pt" n="1">τίς ἀνέβη εἰς τὸν οὐρανὸν καὶ κατέβη; «</div>
+               <div type="part" n="1">τίς ἀνέβη εἰς τὸν οὐρανὸν καὶ κατέβη; «</div>
             </div>
          </div>
       </div>
@@ -1823,7 +1823,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="30">
             <div type="v" n="4">
-               <div type="pt" n="2-4">τίς συνήγαγεν ἀνέμους ἐν κόλπῳ; τίς συνέστρεψεν ὕδωρ ἐν ἱματίῳ; τίς ἐκράτησεν πάντων τῶν ἄκρων τῆς γῆς;</div>
+               <div type="part" n="2-4">τίς συνήγαγεν ἀνέμους ἐν κόλπῳ; τίς συνέστρεψεν ὕδωρ ἐν ἱματίῳ; τίς ἐκράτησεν πάντων τῶν ἄκρων τῆς γῆς;</div>
             </div>
          </div>
       </div>
@@ -1840,7 +1840,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="30">
             <div type="v" n="8">
-               <div type="pt" n="1">μάταιον λόγον καὶ ψευδῆ μακράν μου ποίησον</div>
+               <div type="part" n="1">μάταιον λόγον καὶ ψευδῆ μακράν μου ποίησον</div>
             </div>
          </div>
       </div>
@@ -1868,7 +1868,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="24">
             <div type="v" n="27">
-               <div type="pt" n="1-2">ἑτοίμαζε εἰς τὴν ἔξοδον τὰ ἔργα σου καὶ παρασκευάζου εἰς τὸν ἀγρόν</div>
+               <div type="part" n="1-2">ἑτοίμαζε εἰς τὴν ἔξοδον τὰ ἔργα σου καὶ παρασκευάζου εἰς τὸν ἀγρόν</div>
             </div>
          </div>
       </div>
@@ -1876,7 +1876,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="24">
             <div type="v" n="27">
-               <div type="pt" n="3-4">καὶ πορεύου κατόπισθέν μου καὶ ἀνοικοδομήσεις τὸν οἶκόν σου «</div>
+               <div type="part" n="3-4">καὶ πορεύου κατόπισθέν μου καὶ ἀνοικοδομήσεις τὸν οἶκόν σου «</div>
             </div>
          </div>
       </div>
@@ -1896,7 +1896,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="30">
             <div type="v" n="31">
-               <div type="pt" n="2">καὶ τράγος ἡγούμενος αἰπολίου</div>
+               <div type="part" n="2">καὶ τράγος ἡγούμενος αἰπολίου</div>
             </div>
          </div>
       </div>
@@ -1936,7 +1936,7 @@
          <div type="chapter" n="25">
             <div type="v" n="6">μὴ ἀλαζονεύου ἐνώπιον βασιλέως μηδὲ ἐν τόποις δυναστῶν ὑφίστασο·</div>
             <div type="v" n="7">
-               <div type="pt" n="1-2">κρεῖσσον γὰρ τὸ ῥηθῆναί σοι· ἀνάβαινε πρός με, ἢ ταπεινῶσαί σε ἐν προσώπῳ δυνάστου</div>
+               <div type="part" n="1-2">κρεῖσσον γὰρ τὸ ῥηθῆναί σοι· ἀνάβαινε πρός με, ἢ ταπεινῶσαί σε ἐν προσώπῳ δυνάστου</div>
             </div>
          </div>
       </div>
@@ -1944,7 +1944,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="25">
             <div type="v" n="8">
-               <div type="pt" n="1-2">μὴ πρόσπιπτε εἰς μάχην ταχέως, ἵνα μὴ μεταμεληθῇς ἐπ' ἐσχάτων</div>
+               <div type="part" n="1-2">μὴ πρόσπιπτε εἰς μάχην ταχέως, ἵνα μὴ μεταμεληθῇς ἐπ' ἐσχάτων</div>
             </div>
          </div>
       </div>
@@ -1952,7 +1952,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="25">
             <div type="v" n="8">
-               <div type="pt" n="3">ἡνίκα δ' ἄν σε ὀνειδίσῃ ὁ φίλος,</div>
+               <div type="part" n="3">ἡνίκα δ' ἄν σε ὀνειδίσῃ ὁ φίλος,</div>
             </div>
             <div type="v" n="9">ἀναχώρει εἰς τὰ ὀπίσω, μὴ καταφρόνει</div>
          </div>
@@ -1961,7 +1961,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="25">
             <div type="v" n="10a">
-               <div type="pt" n="1-2">χάρις καὶ φιλία ἐλευθεροῖ, ἃς τήρησον σεαυτῷ, ἵνα μὴ ἐπονείδιστος γένῃ</div>
+               <div type="part" n="1-2">χάρις καὶ φιλία ἐλευθεροῖ, ἃς τήρησον σεαυτῷ, ἵνα μὴ ἐπονείδιστος γένῃ</div>
             </div>
          </div>
       </div>
@@ -1969,7 +1969,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="25">
             <div type="v" n="10α">
-               <div type="pt" n="3">ἀλλὰ φύλαξον τὰς ὁδούς σου εὐσυναλλάκτως</div>
+               <div type="part" n="3">ἀλλὰ φύλαξον τὰς ὁδούς σου εὐσυναλλάκτως</div>
             </div>
          </div>
       </div>
@@ -1989,7 +1989,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="25">
             <div type="v" n="13">
-               <div type="pt" n="1-2">ὥσπερ ἔξοδος χιόνος ἐν ἀμήτῳ κατὰ καῦμα ὠφελεῖ, οὕτως ἄγγελος πιστὸς τοὺς ἀποστείλαντας αὐτόν</div>
+               <div type="part" n="1-2">ὥσπερ ἔξοδος χιόνος ἐν ἀμήτῳ κατὰ καῦμα ὠφελεῖ, οὕτως ἄγγελος πιστὸς τοὺς ἀποστείλαντας αὐτόν</div>
             </div>
          </div>
       </div>
@@ -2028,7 +2028,7 @@
          <div type="chapter" n="25">
             <div type="v" n="21">ἐὰν πεινᾷ ὁ ἐχθρός σου, τρέφε αὐτόν, ἐὰν διψᾷ, πότιζε αὐτόν·</div>
             <div type="v" n="22">
-               <div type="pt" n="1">τοῦτο γὰρ ποιῶν ἄνθρακας σωρεύσεις ἐπὶ τὴν κεφαλὴν αὐτοῦ</div>
+               <div type="part" n="1">τοῦτο γὰρ ποιῶν ἄνθρακας σωρεύσεις ἐπὶ τὴν κεφαλὴν αὐτοῦ</div>
             </div>
          </div>
       </div>
@@ -2114,7 +2114,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="26">
             <div type="v" n="23">
-               <div type="pt" n="2">χείλη λεῖα καρδίαν καλύπτει λυπηράν</div>
+               <div type="part" n="2">χείλη λεῖα καρδίαν καλύπτει λυπηράν</div>
             </div>
          </div>
       </div>
@@ -2122,7 +2122,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="26">
             <div type="v" n="25">
-               <div type="pt" n="1">ἐάν σου δέηται ὁ ἐχθρὸς μεγάλῃ τῇ φωνῇ, μὴ πεισθῇς αὐτῷ</div>
+               <div type="part" n="1">ἐάν σου δέηται ὁ ἐχθρὸς μεγάλῃ τῇ φωνῇ, μὴ πεισθῇς αὐτῷ</div>
             </div>
          </div>
       </div>
@@ -2130,7 +2130,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="26">
             <div type="v" n="25">
-               <div type="pt" n="2">ἑπτὰ γάρ εἰσι πονηρίαι ἐν τῇ καρδίᾳ αὐτοῦ</div>
+               <div type="part" n="2">ἑπτὰ γάρ εἰσι πονηρίαι ἐν τῇ καρδίᾳ αὐτοῦ</div>
             </div>
          </div>
       </div>
@@ -2156,7 +2156,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="27">
             <div type="v" n="10">
-               <div type="pt" n="1">φίλον σὸν καὶ φίλον πατρῷον μὴ ἐγκαταλίπῃς «</div>
+               <div type="part" n="1">φίλον σὸν καὶ φίλον πατρῷον μὴ ἐγκαταλίπῃς «</div>
             </div>
          </div>
       </div>
@@ -2164,7 +2164,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="27">
             <div type="v" n="10">
-               <div type="pt" n="2">εἰς δὲ τὸν οἶκον τοῦ ἀδελφοῦ σου μὴ εἰσέλθῃς ἀτυχῶν</div>
+               <div type="part" n="2">εἰς δὲ τὸν οἶκον τοῦ ἀδελφοῦ σου μὴ εἰσέλθῃς ἀτυχῶν</div>
             </div>
          </div>
       </div>
@@ -2172,7 +2172,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="27">
             <div type="v" n="10">
-               <div type="pt" n="3">κρεῖσσον φίλος ἐγγὺς ἢ ἀδελφὸς μακρὰν οἴκων</div>
+               <div type="part" n="3">κρεῖσσον φίλος ἐγγὺς ἢ ἀδελφὸς μακρὰν οἴκων</div>
             </div>
          </div>
       </div>
@@ -2368,7 +2368,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="29">
             <div type="v" n="24">
-               <div type="pt" n="1">ὃς μερίζεται κλέπτῃ μισεῖ τὴν ἑαυτοῦ ψυχήν «</div>
+               <div type="part" n="1">ὃς μερίζεται κλέπτῃ μισεῖ τὴν ἑαυτοῦ ψυχήν «</div>
             </div>
          </div>
       </div>
@@ -2376,10 +2376,10 @@
       <div type="book" n="Prov">
          <div type="chapter" n="29">
             <div type="v" n="24">
-               <div type="pt" n="2">ἐὰν δὲ ὅρκου προτεθέντος ἀκούσαντες μὴ ἀναγγείλωσιν,</div>
+               <div type="part" n="2">ἐὰν δὲ ὅρκου προτεθέντος ἀκούσαντες μὴ ἀναγγείλωσιν,</div>
             </div>
             <div type="v" n="25">
-               <div type="pt" n="1">φοβηθέντες καὶ αἰσχυνθέντες ἀνθρώπους ὑποσκελισθήσονται</div>
+               <div type="part" n="1">φοβηθέντες καὶ αἰσχυνθέντες ἀνθρώπους ὑποσκελισθήσονται</div>
             </div>
          </div>
       </div>
@@ -2393,7 +2393,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="31">
             <div type="v" n="10">
-               <div type="pt" n="1">γυναῖκα ἀνδρείαν τίς εὑρήσει;</div>
+               <div type="part" n="1">γυναῖκα ἀνδρείαν τίς εὑρήσει;</div>
             </div>
          </div>
       </div>
@@ -2401,7 +2401,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="31">
             <div type="v" n="11">
-               <div type="pt" n="2">ἡ τοιαύτη καλῶν σκύλων οὐκ ἀπορήσει</div>
+               <div type="part" n="2">ἡ τοιαύτη καλῶν σκύλων οὐκ ἀπορήσει</div>
             </div>
          </div>
       </div>
@@ -2415,7 +2415,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="31">
             <div type="v" n="15">
-               <div type="pt" n="1-2">καὶ ἀνίσταται ἐκ νυκτῶν καὶ ἔδωκε βρώματα τῷ οἴκῳ</div>
+               <div type="part" n="1-2">καὶ ἀνίσταται ἐκ νυκτῶν καὶ ἔδωκε βρώματα τῷ οἴκῳ</div>
             </div>
          </div>
       </div>
@@ -2453,7 +2453,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="31">
             <div type="v" n="27">
-               <div type="pt" n="1">στεγναὶ διατριβαὶ οἴκων αὐτῆς</div>
+               <div type="part" n="1">στεγναὶ διατριβαὶ οἴκων αὐτῆς</div>
             </div>
          </div>
       </div>
@@ -2461,7 +2461,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="31">
             <div type="v" n="27">
-               <div type="pt" n="2">σῖτα δὲ ὀκνηρὰ οὐκ ἔφαγεν</div>
+               <div type="part" n="2">σῖτα δὲ ὀκνηρὰ οὐκ ἔφαγεν</div>
             </div>
          </div>
       </div>
@@ -2469,7 +2469,7 @@
       <div type="book" n="Prov">
          <div type="chapter" n="31">
             <div type="v" n="30">
-               <div type="pt" n="2-3">γυνὴ γὰρ συνετὴ εὐλογεῖται· φόβον δὲ κυρίου αὕτη αἰνείτω</div>
+               <div type="part" n="2-3">γυνὴ γὰρ συνετὴ εὐλογεῖται· φόβον δὲ κυρίου αὕτη αἰνείτω</div>
             </div>
          </div>
       </div>

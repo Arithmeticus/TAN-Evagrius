@@ -40,6 +40,7 @@
       <resp roles="editor" who="kalvesmaki"/>
       <change when="2025-11-18" who="kalvesmaki">Started file</change>
       <change when="2026-02-15" who="kalvesmaki">Applied corrections supplied by Benjamin Yanik.</change>
+      <change when="2026-06-16" who="kalvesmaki">Split 165 into two component parts. Added 213.</change>
       <to-do> </to-do>
    </head>
    <text>
@@ -241,7 +242,10 @@
             <p n="78">ܐܡܗ̈ܬܐ ܕܕܘܒܪ̈ܐ ܕܟܝܘܬܐ ܘܡܪܚܡܢܘܬܐ. ܠܐ ܕܝܢ ܐܝܟ ܕܐܬܝܐ ܒܗܕܐ ܠܒܪ ܡ̣ܢ ܗܿܝ ܕܢܦܠܘܚ.</p>
          </div>
          <div type="ch" n="165">
-            <p n="79">ܠܐ ܬܗܡܐ ܡ̣ܢ ܕܬܥܒܕ ܡܪܚܡܢܘܬܐ. ܐܘܪܓܢܘܢ ܓܝܪ ܕܡ̣ܢ ܗܕܐ : ܠܗ̇ܘ ܕܡܛܠܬܢ ܐܬܒܪܢܫ ܠܘܬܢ
+            <p n="79" xml:id="ch165a" next="#ch166b">ܠܐ ܬܗܡܐ ܡ̣ܢ ܕܬܥܒܕ ܡܪܚܡܢܘܬܐ.</p>
+            </div>
+         <div type="ch" n="166">
+            <p n="79" xml:id="ch166b" prev="#ch165a"> ܐܘܪܓܢܘܢ ܓܝܪ ܕܡ̣ܢ ܗܕܐ : ܠܗ̇ܘ ܕܡܛܠܬܢ ܐܬܒܪܢܫ ܠܘܬܢ
                ܕܒܢܝ̈ܢܫܐ ܐܝܬܝܗܿ.</p>
          </div>
          <div type="ch" n="167">
@@ -449,6 +453,10 @@
          <div type="ch" n="212">
             <p n="159">ܛܘܒܘܗܝ ܠܐܝܢܐ ܕܒܕ݂ܪ ܫܟܝܪ̈ܬܐ ܗܠܝܢ ܕܟܢܼܫ ܘܩܕܡ ܕܝ̇ܢܐ ܕܟܝܐ ܕܟܝܐܝܬ ܢܩܘܡ.</p>
          </div>
+         <div type="ch" n="213">
+            <p next="160">ܪܫܐ ܕܝܢ ܕܟܠܗ̇ ܡܠܬܐ ܫܡܥܘ. ܒܢܦܫܟܘܢ ܠܐ ܬܗܡܘܢ ܡܛܠ ܕܟܕ ܠܐ ܝܕܥܝܢ ܐܢܬܘܢ ܐ̇ܬܐ
+               ܡܘܬܐ.</p>
+         </div>
          
          
          
@@ -473,13 +481,13 @@
          <div type="ch" n="202h">
             <p n="B118">ܘܝ ܠܡܿܢ ܕܐܟܼܠ ܩܠܡܐ ܠܐܘܨܪ̈ܘܗܝ ܘܠܐ ܐܘܟܠ ܗܼܘ ܡܢܗܘܢ ܠܣܢܝ̈ܩܐ.</p>
          </div>
-         <div type="ch" n="212b">
+         <div type="ch" n="212c">
             <p n="B119">ܛܘܒܘܗܝ ܠܡܿܢ ܕܗܘܼܐ ܠܒܗ ܡܪܟܒܬܐ ܠܨܠܘܬܗܼ ܘܣܠܩܐ ܒܥܘܬܗ ܠܫܡܝܐ.</p>
          </div>
-         <div type="ch" n="212c">
+         <div type="ch" n="212d">
             <p n="B120">ܛܘܒܘܗܝ ܠܡܿܢ ܕܗܘ̈ܝ ܡ̈ܠܘܗܝ ܠܟܘܠܠܗܼ ܘܥܒ̈ܕܘܗܝ ܠܪܘܡܪܡܗ.</p>
          </div>
-         <div type="ch" n="212d">
+         <div type="ch" n="212e">
             <p n="B121">ܛܘܒܘܗܝ ܠܟܠ ܕܣܡ ܩܕܡ ܥܝ̈ܢܘܗܝ ܕܠܝܬ ܕܘܟܬܐ ܕܢܚܛܐ ܒܗܼܿ ܘܒܟܠ ܕܘܟ ܐܠܗܐ ܗܘ.</p>
          </div>
          

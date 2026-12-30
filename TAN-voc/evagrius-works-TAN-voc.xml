@@ -641,6 +641,14 @@
                 The first sixteen are aphoristic definitions of physical maladies, interpreted
                 spiritually. The last seventeen are definitions drawn from the book of Proverbs.</desc>
         </item>
+        <item affects-element="version">
+            <IRI>tag:evagriusponticus.net,2015:cpg2442:version:syr</IRI>
+            <name>cpg2442-syr</name>
+            <name xml:lang="grc">Syriac translation of Κεφάλαια λγʹ κατ᾿ ἀκολουθίαν</name>
+            <name xml:lang="eng">Syriac translation of Thirty-Three Chapters</name>
+            <name>Syriac translation of Chapters 33</name>
+            <name xml:lang="lat">Capitula xxxiii (definitiones passionum animae rationalis)</name>
+        </item>
         
         <item>
             <IRI>tag:evagriusponticus.net,2015:cpg2443</IRI>
@@ -1744,15 +1752,21 @@
             <desc>The works assigned CPG numbers 6583a and 6583b were originally a single set of
                 more than two hundred gnomic sayings, exhorting readers to ascetic discipline. The
                 work has been traditionally assigned to Nilus or Hesychius, but recently some
-                scholars (Veder, Miltenova, and Tkebuchava have credited the work to Evagrius on the
-                basis of Slavonic and Georgian translations. The text has suffered. At some point,
-                an editor or scribe broke the maxims into two halves (in the middle of ch. 114). We
-                have manuscripts that attest to an integral edition, as well as manuscripts that
-                attest only to the first or the second half. Many of these versions travel with
-                other treatises that are ascribed to Nilus, but are now securely identified as being
-                by Evagrius. The PG edition, the most accessible and familiar, draws largely from
-                Orelli's 1819 edition, and is not based upon the best manuscripts. It lacks at least
-                one kephalaion and has suboptimal readings. A new edition is needed. </desc>
+                scholars (Veder, Miltenova, and Tkebuchava) have credited the work to Evagrius on
+                the basis of Slavonic and Georgian translations. In a forthcoming article I argue
+                that the text has a strong Evagrian influence, but is really by the same author as
+                the Short Commentary on Psalms attributed to Hesychius of Jerusalem. The text is
+                retained in the Guide to Evagrius because because (1) like the Disciples of Evagrius, it
+                attests to the first-generation readers of Evagrius; and (2) transcriptions of the
+                ancient translations of the text are very difficult to find and compare.</desc>
+            <desc>The text has suffered. At some point, an editor or scribe broke the maxims into
+                two halves (in the middle of ch. 114). We have manuscripts that attest to an
+                integral edition, as well as manuscripts that attest only to the first or the second
+                half. Many of these versions travel with other treatises that are ascribed to Nilus,
+                but are now securely identified as being by Evagrius. The PG edition, the most
+                accessible and familiar, draws largely from Orelli's 1819 edition, and is not based
+                upon the best manuscripts. It lacks at least one kephalaion and has suboptimal
+                readings. A new edition is needed. </desc>
             <desc>Regarding the title: the most common title in Greek manuscripts is γρῶμαι
                 βιωφελεῖς ἀπάγουσαι τῶν φθαρτῶν καὶ κολλῶσαι τοῖς ἀφθάρτοις τὸν ἄνθρωπον, Maxims
                 Useful for Life, Leading a Person away from the Corrupt and Binding Him to the

@@ -9,3 +9,4 @@ tmp*
 *-old.xml
 *.bak
 archive/*
+do_not_release/*

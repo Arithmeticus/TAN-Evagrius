@@ -39,6 +39,7 @@
       </vocabulary-key>
       <file-resp who="kalvesmaki"/>
       <resp roles="editor" who="kalvesmaki"/>
+      <change when="2026-06-18" who="yanik">Corrected refs to 23 = 11; 98 = 6 (not 29)</change>
       <change when="2026-01-15" who="yanik">Proofread file</change>
       <change when="2025-11-14" who="kalvesmaki">Started file</change>
       <to-do> </to-do>
@@ -100,8 +101,8 @@
          
          
          
-         <div type="ch" n="">
-            <p n="11">ܒܡܥܝܩܢܝܬܐ ܐܘܕܐ ܘܢܝܪܐ ܡܬܩܠܠ.</p>
+         <div type="ch" n="11">
+            <p n="23">ܒܡܥܝܩܢܝܬܐ ܐܘܕܐ ܘܢܝܪܐ ܡܬܩܠܠ.</p>
          </div>
          <div type="ch" n="12">
             <p n="24">ܒܢܣܝ̈ܘܢܐ ܐܙܕܗܪ. ܠܣܓܝ̈ܐܐ ܘܠܪ̈ܘܪܒܐ ܐܟܣ.</p>
@@ -263,7 +264,7 @@
          
          
          
-         <div type="ch" n="29">
+         <div type="ch" n="6">
             <p n="98">ܠܟܠ ܣܘܪܥܢܐ ܡ̣ܢ ܩܕܡ ܫܘܠܡܗ ܥܠ ܪܫܗ ܥܩܒ.</p>
          </div>
          <div type="ch" n="15">
